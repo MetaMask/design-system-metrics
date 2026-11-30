@@ -1,9 +1,9 @@
 {
   "component": "Button",
-  "generatedAt": "2026-11-23T08:28:29.594Z",
+  "generatedAt": "2026-11-30T08:21:24.009Z",
   "projects": {
     "extension": {
-      "filesScanned": 3893,
+      "filesScanned": 3727,
       "targetComponent": "Button",
       "mmds": {
         "totalInstances": 6,
@@ -83,15 +83,15 @@
         }
       },
       "deprecated": {
-        "totalInstances": 33,
-        "filesCount": 22,
+        "totalInstances": 27,
+        "filesCount": 18,
         "props": {
           "onClick": {
-            "count": 28,
+            "count": 24,
             "values": {
-              "{onClose}": 4,
-              "{onCancel}": 4,
-              "{onSubmit}": 3,
+              "{onClose}": 3,
+              "{onCancel}": 3,
+              "{onSubmit}": 2,
               "{async () => { await onClose(); navigate(NETWORKS_ROUTE); }}": 1,
               "{() => { dispatch(setIpfsGateway(IPFS_DEFAULT_GATEWAY_URL)); dispatch(setIsIpf...}": 1,
               "{onClick}": 1,
@@ -107,20 +107,19 @@
               "{clearPendingDisconnect}": 1,
               "{handleDisconnectAccount}": 1,
               "{() => setIsShowingRemoveWarning(true)}": 1,
-              "{onSubmitClick}": 1,
               "{() => { updateTransactionSettings(); onModalClose(); }}": 1
             }
           },
           "variant": {
-            "count": 23,
+            "count": 18,
             "values": {
-              "{ButtonVariant.Secondary}": 7,
-              "{ButtonVariant.Primary}": 7,
-              "{BUTTON_VARIANT.SECONDARY}": 3,
+              "{ButtonVariant.Secondary}": 6,
+              "{ButtonVariant.Primary}": 5,
               "{ButtonVariant.Link}": 2,
-              "{BUTTON_VARIANT.PRIMARY}": 2,
+              "{BUTTON_VARIANT.SECONDARY}": 2,
               "{cancelVariant ?? ButtonVariant.Secondary}": 1,
-              "{submitVariant ?? ButtonVariant.Primary}": 1
+              "{submitVariant ?? ButtonVariant.Primary}": 1,
+              "{BUTTON_VARIANT.PRIMARY}": 1
             }
           },
           "size": {
@@ -132,24 +131,6 @@
               "{ButtonLinkSize.Inherit}": 1
             }
           },
-          "className": {
-            "count": 15,
-            "values": {
-              "\"invalid-custom-network-alert__footer-row-button\"": 2,
-              "\"page-container__footer-button select-quote-popover__button\"": 2,
-              "\"create-new-vault__submit-button\"": 1,
-              "\"hold-to-reveal-button__button-hold\"": 1,
-              "\"show-more__button\"": 1,
-              "\"terms-of-use-popup__scroll-button\"": 1,
-              "{classnames( 'page-container__footer-button', 'page-container__footer-button__...}": 1,
-              "{classnames( 'page-container__footer-button', footerButtonClassName, )}": 1,
-              "\"confirm-add-suggested-token__link\"": 1,
-              "\"set-approval-for-all-warning__footer__approve-button\"": 1,
-              "\"set-approval-for-all-warning__footer__cancel-button\"": 1,
-              "{classnames({ centered: !onCancel, })}": 1,
-              "\"snap-view__content__remove-button\"": 1
-            }
-          },
           "block": {
             "count": 15,
             "values": {
@@ -157,11 +138,10 @@
             }
           },
           "disabled": {
-            "count": 10,
+            "count": 9,
             "values": {
               "{alertState === LOADING}": 2,
               "true (shorthand)": 2,
-              "{!isValid}": 1,
               "{!isTermsOfUseChecked || !isScrolledToBottom}": 1,
               "{disabled}": 1,
               "{Boolean(loading)}": 1,
@@ -169,10 +149,22 @@
               "{!didFormChange}": 1
             }
           },
-          "data-testid": {
-            "count": 10,
+          "className": {
+            "count": 9,
             "values": {
-              "\"create-new-vault-submit-button\"": 1,
+              "\"invalid-custom-network-alert__footer-row-button\"": 2,
+              "\"show-more__button\"": 1,
+              "\"terms-of-use-popup__scroll-button\"": 1,
+              "{classnames( 'page-container__footer-button', 'page-container__footer-button__...}": 1,
+              "{classnames( 'page-container__footer-button', footerButtonClassName, )}": 1,
+              "\"confirm-add-suggested-token__link\"": 1,
+              "{classnames({ centered: !onCancel, })}": 1,
+              "\"snap-view__content__remove-button\"": 1
+            }
+          },
+          "data-testid": {
+            "count": 9,
+            "values": {
               "\"modalSnapLinkButton\"": 1,
               "\"terms-of-use-scroll-button\"": 1,
               "\"terms-of-use-agree-button\"": 1,
@@ -185,15 +177,15 @@
             }
           },
           "width": {
-            "count": 5,
+            "count": 4,
             "values": {
-              "{BlockSize.Full}": 5
+              "{BlockSize.Full}": 4
             }
           },
           "danger": {
-            "count": 4,
+            "count": 3,
             "values": {
-              "true (shorthand)": 3,
+              "true (shorthand)": 2,
               "\"true\"": 1
             }
           },
@@ -229,30 +221,6 @@
             "count": 1,
             "values": {
               "9": 1
-            }
-          },
-          "type": {
-            "count": 1,
-            "values": {
-              "\"submit\"": 1
-            }
-          },
-          "onPointerDown": {
-            "count": 1,
-            "values": {
-              "{onMouseDown}": 1
-            }
-          },
-          "onPointerUp": {
-            "count": 1,
-            "values": {
-              "{onMouseUp}": 1
-            }
-          },
-          "textProps": {
-            "count": 1,
-            "values": {
-              "{{ display: Display.Flex, alignItems: AlignItems.center }}": 1
             }
           },
           "padding": {
@@ -306,17 +274,17 @@
         }
       },
       "overall": {
-        "totalInstances": 39,
-        "filesCount": 27,
+        "totalInstances": 33,
+        "filesCount": 23,
         "props": {
           "onClick": {
-            "count": 34,
+            "count": 30,
             "values": {
-              "{onClose}": 4,
-              "{onCancel}": 4,
-              "{onSubmit}": 3,
+              "{onClose}": 3,
+              "{onCancel}": 3,
               "{onClick}": 2,
               "{onAccept}": 2,
+              "{onSubmit}": 2,
               "{async () => { await onClose(); navigate(NETWORKS_ROUTE); }}": 1,
               "{() => { dispatch(setIpfsGateway(IPFS_DEFAULT_GATEWAY_URL)); dispatch(setIsIpf...}": 1,
               "{cancelTransaction}": 1,
@@ -334,20 +302,19 @@
               "{clearPendingDisconnect}": 1,
               "{handleDisconnectAccount}": 1,
               "{() => setIsShowingRemoveWarning(true)}": 1,
-              "{onSubmitClick}": 1,
               "{() => { updateTransactionSettings(); onModalClose(); }}": 1
             }
           },
           "variant": {
-            "count": 29,
+            "count": 24,
             "values": {
-              "{ButtonVariant.Secondary}": 10,
-              "{ButtonVariant.Primary}": 10,
-              "{BUTTON_VARIANT.SECONDARY}": 3,
+              "{ButtonVariant.Secondary}": 9,
+              "{ButtonVariant.Primary}": 8,
               "{ButtonVariant.Link}": 2,
-              "{BUTTON_VARIANT.PRIMARY}": 2,
+              "{BUTTON_VARIANT.SECONDARY}": 2,
               "{cancelVariant ?? ButtonVariant.Secondary}": 1,
-              "{submitVariant ?? ButtonVariant.Primary}": 1
+              "{submitVariant ?? ButtonVariant.Primary}": 1,
+              "{BUTTON_VARIANT.PRIMARY}": 1
             }
           },
           "size": {
@@ -360,26 +327,6 @@
               "{ButtonLinkSize.Inherit}": 1
             }
           },
-          "className": {
-            "count": 17,
-            "values": {
-              "\"invalid-custom-network-alert__footer-row-button\"": 2,
-              "\"page-container__footer-button select-quote-popover__button\"": 2,
-              "\"create-new-vault__submit-button\"": 1,
-              "\"hold-to-reveal-button__button-hold\"": 1,
-              "\"home-notification__accept-button\"": 1,
-              "\"home-notification__ignore-button\"": 1,
-              "\"show-more__button\"": 1,
-              "\"terms-of-use-popup__scroll-button\"": 1,
-              "{classnames( 'page-container__footer-button', 'page-container__footer-button__...}": 1,
-              "{classnames( 'page-container__footer-button', footerButtonClassName, )}": 1,
-              "\"confirm-add-suggested-token__link\"": 1,
-              "\"set-approval-for-all-warning__footer__approve-button\"": 1,
-              "\"set-approval-for-all-warning__footer__cancel-button\"": 1,
-              "{classnames({ centered: !onCancel, })}": 1,
-              "\"snap-view__content__remove-button\"": 1
-            }
-          },
           "block": {
             "count": 15,
             "values": {
@@ -387,10 +334,9 @@
             }
           },
           "data-testid": {
-            "count": 14,
+            "count": 13,
             "values": {
               "\"cancel-button\"": 1,
-              "\"create-new-vault-submit-button\"": 1,
               "\"modalSnapLinkButton\"": 1,
               "\"terms-of-use-scroll-button\"": 1,
               "\"terms-of-use-agree-button\"": 1,
@@ -405,12 +351,26 @@
               "\"update-transaction-settings-button\"": 1
             }
           },
+          "className": {
+            "count": 11,
+            "values": {
+              "\"invalid-custom-network-alert__footer-row-button\"": 2,
+              "\"home-notification__accept-button\"": 1,
+              "\"home-notification__ignore-button\"": 1,
+              "\"show-more__button\"": 1,
+              "\"terms-of-use-popup__scroll-button\"": 1,
+              "{classnames( 'page-container__footer-button', 'page-container__footer-button__...}": 1,
+              "{classnames( 'page-container__footer-button', footerButtonClassName, )}": 1,
+              "\"confirm-add-suggested-token__link\"": 1,
+              "{classnames({ centered: !onCancel, })}": 1,
+              "\"snap-view__content__remove-button\"": 1
+            }
+          },
           "disabled": {
-            "count": 10,
+            "count": 9,
             "values": {
               "{alertState === LOADING}": 2,
               "true (shorthand)": 2,
-              "{!isValid}": 1,
               "{!isTermsOfUseChecked || !isScrolledToBottom}": 1,
               "{disabled}": 1,
               "{Boolean(loading)}": 1,
@@ -419,15 +379,15 @@
             }
           },
           "width": {
-            "count": 5,
+            "count": 4,
             "values": {
-              "{BlockSize.Full}": 5
+              "{BlockSize.Full}": 4
             }
           },
           "danger": {
-            "count": 4,
+            "count": 3,
             "values": {
-              "true (shorthand)": 3,
+              "true (shorthand)": 2,
               "\"true\"": 1
             }
           },
@@ -475,30 +435,6 @@
             "count": 1,
             "values": {
               "{props}": 1
-            }
-          },
-          "type": {
-            "count": 1,
-            "values": {
-              "\"submit\"": 1
-            }
-          },
-          "onPointerDown": {
-            "count": 1,
-            "values": {
-              "{onMouseDown}": 1
-            }
-          },
-          "onPointerUp": {
-            "count": 1,
-            "values": {
-              "{onMouseUp}": 1
-            }
-          },
-          "textProps": {
-            "count": 1,
-            "values": {
-              "{{ display: Display.Flex, alignItems: AlignItems.center }}": 1
             }
           },
           "padding": {
@@ -570,12 +506,12 @@
         }
       },
       "deprecatedByLegacyComponent": {
-        "Button": 29,
+        "Button": 23,
         "ButtonPrimary": 4
       }
     },
     "mobile": {
-      "filesScanned": 9695,
+      "filesScanned": 9875,
       "targetComponent": "Button",
       "mmds": {
         "totalInstances": 2,
