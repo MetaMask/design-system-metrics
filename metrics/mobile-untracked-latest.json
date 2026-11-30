@@ -1,6 +1,6 @@
 {
   "project": "mobile",
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "teams": [
     "@MetaMask/accounts-engineers",
     "@MetaMask/card",
@@ -22,21 +22,16 @@
     "@MetaMask/web3auth"
   ],
   "summary": {
-    "filesScanned": 7826,
-    "totalJSXUsages": 26265,
-    "trackedDeprecated": 2272,
-    "trackedMMDS": 11673,
-    "untrackedTotal": 12320,
-    "uniqueUntrackedComponents": 271,
-    "replaceableNow": 183,
-    "replaceableInstances": 3174,
-    "futureDSCandidates": 88,
+    "filesScanned": 8004,
+    "totalJSXUsages": 26670,
+    "trackedDeprecated": 2258,
+    "trackedMMDS": 11985,
+    "untrackedTotal": 12427,
+    "uniqueUntrackedComponents": 274,
+    "replaceableNow": 171,
+    "replaceableInstances": 2970,
+    "futureDSCandidates": 103,
     "codeOwnerBreakdown": {
-      "@MetaMask/core-platform": {
-        "replaceableComponents": 5,
-        "futureDSComponents": 5,
-        "replaceableInstances": 31
-      },
       "@MetaMask/wallet-integrations": {
         "replaceableComponents": 3,
         "futureDSComponents": 0,
@@ -44,13 +39,18 @@
       },
       "@MetaMask/mobile-core-ux": {
         "replaceableComponents": 37,
-        "futureDSComponents": 11,
-        "replaceableInstances": 237
+        "futureDSComponents": 13,
+        "replaceableInstances": 208
       },
       "@MetaMask/metamask-assets": {
-        "replaceableComponents": 36,
-        "futureDSComponents": 14,
-        "replaceableInstances": 158
+        "replaceableComponents": 38,
+        "futureDSComponents": 15,
+        "replaceableInstances": 155
+      },
+      "@MetaMask/core-platform": {
+        "replaceableComponents": 5,
+        "futureDSComponents": 5,
+        "replaceableInstances": 31
       },
       "@MetaMask/transactions": {
         "replaceableComponents": 1,
@@ -58,39 +58,39 @@
         "replaceableInstances": 3
       },
       "@MetaMask/social-ai": {
-        "replaceableComponents": 32,
+        "replaceableComponents": 33,
         "futureDSComponents": 19,
-        "replaceableInstances": 257
+        "replaceableInstances": 272
       },
       "@MetaMask/predict": {
-        "replaceableComponents": 45,
-        "futureDSComponents": 26,
-        "replaceableInstances": 318
+        "replaceableComponents": 42,
+        "futureDSComponents": 27,
+        "replaceableInstances": 265
       },
       "@MetaMask/accounts-engineers": {
-        "replaceableComponents": 18,
-        "futureDSComponents": 7,
-        "replaceableInstances": 91
+        "replaceableComponents": 17,
+        "futureDSComponents": 8,
+        "replaceableInstances": 85
       },
       "@MetaMask/money-movement": {
-        "replaceableComponents": 27,
-        "futureDSComponents": 20,
-        "replaceableInstances": 228
+        "replaceableComponents": 26,
+        "futureDSComponents": 21,
+        "replaceableInstances": 212
       },
       "@MetaMask/perps": {
         "replaceableComponents": 43,
-        "futureDSComponents": 28,
-        "replaceableInstances": 283
+        "futureDSComponents": 29,
+        "replaceableInstances": 267
       },
       "@MetaMask/swaps-engineers": {
-        "replaceableComponents": 38,
-        "futureDSComponents": 10,
-        "replaceableInstances": 181
+        "replaceableComponents": 34,
+        "futureDSComponents": 13,
+        "replaceableInstances": 150
       },
       "@MetaMask/confirmations": {
-        "replaceableComponents": 40,
-        "futureDSComponents": 16,
-        "replaceableInstances": 308
+        "replaceableComponents": 39,
+        "futureDSComponents": 21,
+        "replaceableInstances": 293
       },
       "@MetaMask/product-safety": {
         "replaceableComponents": 2,
@@ -102,43 +102,43 @@
         "futureDSComponents": 5,
         "replaceableInstances": 51
       },
-      "@MetaMask/engagement": {
-        "replaceableComponents": 8,
+      "@MetaMask/mobile-platform": {
+        "replaceableComponents": 2,
         "futureDSComponents": 2,
-        "replaceableInstances": 22
+        "replaceableInstances": 2
       },
       "@MetaMask/rewards": {
+        "replaceableComponents": 20,
+        "futureDSComponents": 12,
+        "replaceableInstances": 137
+      },
+      "@MetaMask/earn": {
+        "replaceableComponents": 23,
+        "futureDSComponents": 15,
+        "replaceableInstances": 123
+      },
+      "@MetaMask/card": {
         "replaceableComponents": 22,
-        "futureDSComponents": 11,
-        "replaceableInstances": 147
+        "futureDSComponents": 19,
+        "replaceableInstances": 143
       },
       "@MetaMask/universal-kyc": {
         "replaceableComponents": 4,
         "futureDSComponents": 2,
         "replaceableInstances": 14
       },
-      "@MetaMask/card": {
-        "replaceableComponents": 24,
-        "futureDSComponents": 18,
-        "replaceableInstances": 143
-      },
-      "@MetaMask/mobile-platform": {
-        "replaceableComponents": 2,
+      "@MetaMask/engagement": {
+        "replaceableComponents": 8,
         "futureDSComponents": 2,
-        "replaceableInstances": 2
-      },
-      "@MetaMask/earn": {
-        "replaceableComponents": 24,
-        "futureDSComponents": 12,
-        "replaceableInstances": 136
+        "replaceableInstances": 22
       }
     }
   },
   "replaceableWithMMDS": [
     {
       "component": "Text",
-      "instances": 300,
-      "fileCount": 83,
+      "instances": 284,
+      "fileCount": 78,
       "sourceCategory": "mixed",
       "canonicalSource": "Base/Text",
       "importSources": [
@@ -146,7 +146,6 @@
         "react-native",
         "../../Base/Text",
         "../../../Base/Text",
-        "../../primitives/Text",
         "../../../../Base/Text",
         "(local or re-export)",
         "../../../../../Base/Text",
@@ -174,11 +173,11 @@
         "@MetaMask/confirmations"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 174,
-        "@MetaMask/core-platform": 3,
+        "@unknown": 158,
         "@MetaMask/wallet-integrations": 5,
         "@MetaMask/mobile-core-ux": 49,
         "@MetaMask/metamask-assets": 16,
+        "@MetaMask/core-platform": 3,
         "@MetaMask/transactions": 3,
         "@MetaMask/social-ai": 5,
         "@MetaMask/predict": 2,
@@ -187,6 +186,53 @@
         "@MetaMask/perps": 4,
         "@MetaMask/swaps-engineers": 2,
         "@MetaMask/confirmations": 14
+      }
+    },
+    {
+      "component": "Animated",
+      "instances": 232,
+      "fileCount": 143,
+      "sourceCategory": "platform-primitive",
+      "canonicalSource": "react-native",
+      "importSources": [
+        "react-native",
+        "react-native-reanimated"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "ButtonAnimated",
+          "confidence": "medium"
+        },
+        {
+          "component": "HeaderStandardAnimated",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/social-ai",
+        "@unknown",
+        "@MetaMask/perps",
+        "@MetaMask/card",
+        "@MetaMask/metamask-assets"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/product-safety": 1,
+        "@unknown": 53,
+        "@MetaMask/web3auth": 1,
+        "@MetaMask/mobile-core-ux": 6,
+        "@MetaMask/mobile-platform": 1,
+        "@MetaMask/swaps-engineers": 5,
+        "@MetaMask/metamask-assets": 13,
+        "@MetaMask/social-ai": 60,
+        "@MetaMask/accounts-engineers": 1,
+        "@MetaMask/rewards": 9,
+        "@MetaMask/earn": 9,
+        "@MetaMask/money-movement": 11,
+        "@MetaMask/predict": 9,
+        "@MetaMask/perps": 32,
+        "@MetaMask/card": 14,
+        "@MetaMask/universal-kyc": 4,
+        "@MetaMask/confirmations": 3
       }
     },
     {
@@ -212,7 +258,7 @@
         "@MetaMask/mobile-core-ux"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 48,
+        "@unknown": 47,
         "@MetaMask/product-safety": 1,
         "@MetaMask/web3auth": 15,
         "@MetaMask/wallet-integrations": 1,
@@ -228,66 +274,20 @@
         "@MetaMask/confirmations": 3,
         "@MetaMask/money-movement": 11,
         "@MetaMask/predict": 12,
-        "@MetaMask/card": 19,
+        "@MetaMask/card": 20,
         "@MetaMask/swaps-engineers": 8
-      }
-    },
-    {
-      "component": "Animated",
-      "instances": 229,
-      "fileCount": 146,
-      "sourceCategory": "platform-primitive",
-      "canonicalSource": "react-native",
-      "importSources": [
-        "react-native",
-        "react-native-reanimated"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "ButtonAnimated",
-          "confidence": "medium"
-        },
-        {
-          "component": "HeaderStandardAnimated",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/social-ai",
-        "@unknown",
-        "@MetaMask/perps",
-        "@MetaMask/money-movement",
-        "@MetaMask/metamask-assets"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/product-safety": 1,
-        "@unknown": 57,
-        "@MetaMask/web3auth": 1,
-        "@MetaMask/mobile-core-ux": 6,
-        "@MetaMask/mobile-platform": 1,
-        "@MetaMask/swaps-engineers": 5,
-        "@MetaMask/metamask-assets": 10,
-        "@MetaMask/social-ai": 60,
-        "@MetaMask/accounts-engineers": 1,
-        "@MetaMask/rewards": 8,
-        "@MetaMask/earn": 10,
-        "@MetaMask/money-movement": 11,
-        "@MetaMask/predict": 9,
-        "@MetaMask/perps": 32,
-        "@MetaMask/card": 10,
-        "@MetaMask/universal-kyc": 4,
-        "@MetaMask/confirmations": 3
       }
     },
     {
       "component": "Image",
       "instances": 176,
-      "fileCount": 158,
-      "sourceCategory": "platform-primitive",
-      "canonicalSource": "expo-image",
+      "fileCount": 160,
+      "sourceCategory": "mixed",
+      "canonicalSource": "primitives/Image",
       "importSources": [
+        "react-native",
         "expo-image",
-        "react-native"
+        "../../primitives/Image"
       ],
       "mmdsMatches": [
         {
@@ -303,19 +303,19 @@
         "@MetaMask/social-ai"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/core-platform": 1,
         "@MetaMask/web3auth": 7,
         "@MetaMask/mobile-core-ux": 6,
         "@unknown": 41,
         "@MetaMask/metamask-assets": 5,
+        "@MetaMask/core-platform": 1,
         "@MetaMask/social-ai": 11,
-        "@MetaMask/rewards": 9,
-        "@MetaMask/predict": 34,
+        "@MetaMask/rewards": 8,
+        "@MetaMask/predict": 33,
         "@MetaMask/engagement": 2,
         "@MetaMask/universal-kyc": 1,
         "@MetaMask/accounts-engineers": 2,
-        "@MetaMask/confirmations": 8,
-        "@MetaMask/perps": 13,
+        "@MetaMask/confirmations": 9,
+        "@MetaMask/perps": 14,
         "@MetaMask/money-movement": 8,
         "@MetaMask/earn": 12,
         "@MetaMask/card": 11,
@@ -324,13 +324,13 @@
     },
     {
       "component": "Box",
-      "instances": 166,
+      "instances": 167,
       "fileCount": 70,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "components/UI/Box/Box",
       "importSources": [
-        "../../UI/Box/Box",
         "../../../components/UI/Box/Box",
+        "../../UI/Box/Box",
         "../../Box/Box",
         "../../../../UI/Box/Box",
         "../../../Ramp/Aggregator/components/Box",
@@ -345,14 +345,6 @@
         {
           "component": "Box",
           "confidence": "exact"
-        },
-        {
-          "component": "BoxColumn",
-          "confidence": "medium"
-        },
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
         }
       ],
       "codeOwners": [
@@ -363,48 +355,14 @@
         "@MetaMask/money-movement"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/core-platform": 24,
         "@unknown": 2,
+        "@MetaMask/core-platform": 24,
         "@MetaMask/swaps-engineers": 37,
-        "@MetaMask/confirmations": 57,
+        "@MetaMask/confirmations": 58,
         "@MetaMask/engagement": 3,
         "@MetaMask/accounts-engineers": 26,
         "@MetaMask/metamask-assets": 3,
         "@MetaMask/money-movement": 14
-      }
-    },
-    {
-      "component": "ActivityDetailRow",
-      "instances": 78,
-      "fileCount": 16,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "Views/ActivityDetails/components/ActivityDetailsLayout",
-      "importSources": [
-        "../components/ActivityDetailsLayout",
-        "./ActivityDetailsLayout",
-        "../../components",
-        "../../components/ActivityDetailsLayout",
-        "../../../../Views/ActivityDetails/components/ActivityDetailsLayout",
-        "../../../../Views/ActivityDetails/components",
-        "../../../../../../Views/ActivityDetails/components"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/mobile-core-ux",
-        "@MetaMask/swaps-engineers",
-        "@MetaMask/perps",
-        "@MetaMask/predict"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/mobile-core-ux": 30,
-        "@MetaMask/perps": 16,
-        "@MetaMask/swaps-engineers": 17,
-        "@MetaMask/predict": 15
       }
     },
     {
@@ -441,8 +399,8 @@
     },
     {
       "component": "InfoRow",
-      "instances": 66,
-      "fileCount": 30,
+      "instances": 68,
+      "fileCount": 32,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "Views/confirmations/components/UI/info-row",
       "importSources": [
@@ -460,10 +418,6 @@
       ],
       "mmdsMatches": [
         {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
-        {
           "component": "KeyValueRow",
           "confidence": "medium"
         }
@@ -474,14 +428,14 @@
         "@MetaMask/web3auth"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/confirmations": 60,
+        "@MetaMask/confirmations": 62,
         "@unknown": 3,
         "@MetaMask/web3auth": 3
       }
     },
     {
       "component": "Row",
-      "instances": 61,
+      "instances": 63,
       "fileCount": 14,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "Aggregator/components/Row",
@@ -491,10 +445,6 @@
         "../../components/Row"
       ],
       "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
         {
           "component": "KeyValueRow",
           "confidence": "medium"
@@ -508,7 +458,7 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/predict": 2,
-        "@MetaMask/money-movement": 46,
+        "@MetaMask/money-movement": 48,
         "@unknown": 9,
         "@MetaMask/earn": 4
       }
@@ -563,8 +513,8 @@
     },
     {
       "component": "RefreshControl",
-      "instances": 43,
-      "fileCount": 40,
+      "instances": 45,
+      "fileCount": 41,
       "sourceCategory": "platform-primitive",
       "canonicalSource": "react-native",
       "importSources": [
@@ -584,7 +534,7 @@
         "@MetaMask/predict"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 9,
+        "@unknown": 10,
         "@MetaMask/mobile-core-ux": 4,
         "@MetaMask/metamask-assets": 3,
         "@MetaMask/social-ai": 8,
@@ -593,14 +543,14 @@
         "@MetaMask/predict": 4,
         "@MetaMask/perps": 2,
         "@MetaMask/earn": 2,
-        "@MetaMask/card": 2,
+        "@MetaMask/card": 3,
         "@MetaMask/swaps-engineers": 2
       }
     },
     {
       "component": "FlashList",
-      "instances": 41,
-      "fileCount": 40,
+      "instances": 43,
+      "fileCount": 42,
       "sourceCategory": "third-party",
       "canonicalSource": "@shopify/flash-list",
       "importSources": [
@@ -629,7 +579,7 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/mobile-core-ux": 5,
-        "@unknown": 9,
+        "@unknown": 11,
         "@MetaMask/accounts-engineers": 4,
         "@MetaMask/metamask-assets": 9,
         "@MetaMask/rewards": 1,
@@ -642,51 +592,9 @@
       }
     },
     {
-      "component": "TextInput",
-      "instances": 40,
-      "fileCount": 29,
-      "sourceCategory": "platform-primitive",
-      "canonicalSource": "react-native",
-      "importSources": [
-        "react-native"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "Input",
-          "confidence": "high"
-        },
-        {
-          "component": "Text",
-          "confidence": "high"
-        },
-        {
-          "component": "HelpText",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@unknown",
-        "@MetaMask/metamask-assets",
-        "@MetaMask/social-ai",
-        "@MetaMask/accounts-engineers",
-        "@MetaMask/money-movement"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 24,
-        "@MetaMask/core-platform": 1,
-        "@MetaMask/social-ai": 2,
-        "@MetaMask/mobile-core-ux": 1,
-        "@MetaMask/accounts-engineers": 2,
-        "@MetaMask/metamask-assets": 5,
-        "@MetaMask/money-movement": 2,
-        "@MetaMask/card": 1,
-        "@MetaMask/confirmations": 2
-      }
-    },
-    {
       "component": "RewardsErrorBanner",
-      "instances": 38,
-      "fileCount": 38,
+      "instances": 39,
+      "fileCount": 39,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "components/RewardsErrorBanner",
       "importSources": [
@@ -708,13 +616,13 @@
         "@MetaMask/rewards"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/rewards": 38
+        "@MetaMask/rewards": 39
       }
     },
     {
       "component": "StyledButton",
-      "instances": 37,
-      "fileCount": 20,
+      "instances": 36,
+      "fileCount": 19,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "UI/StyledButton",
       "importSources": [
@@ -749,7 +657,7 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/web3auth": 3,
-        "@unknown": 11,
+        "@unknown": 10,
         "@MetaMask/metamask-assets": 5,
         "@MetaMask/mobile-core-ux": 12,
         "@MetaMask/accounts-engineers": 3,
@@ -758,9 +666,51 @@
       }
     },
     {
+      "component": "TextInput",
+      "instances": 36,
+      "fileCount": 26,
+      "sourceCategory": "platform-primitive",
+      "canonicalSource": "react-native",
+      "importSources": [
+        "react-native"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "Input",
+          "confidence": "high"
+        },
+        {
+          "component": "Text",
+          "confidence": "high"
+        },
+        {
+          "component": "HelpText",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@unknown",
+        "@MetaMask/metamask-assets",
+        "@MetaMask/social-ai",
+        "@MetaMask/accounts-engineers",
+        "@MetaMask/money-movement"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 20,
+        "@MetaMask/core-platform": 1,
+        "@MetaMask/social-ai": 2,
+        "@MetaMask/mobile-core-ux": 1,
+        "@MetaMask/accounts-engineers": 2,
+        "@MetaMask/metamask-assets": 5,
+        "@MetaMask/money-movement": 2,
+        "@MetaMask/card": 1,
+        "@MetaMask/confirmations": 2
+      }
+    },
+    {
       "component": "Svg",
-      "instances": 34,
-      "fileCount": 31,
+      "instances": 36,
+      "fileCount": 33,
       "sourceCategory": "platform-primitive",
       "canonicalSource": "react-native-svg",
       "importSources": [
@@ -777,7 +727,7 @@
         "@MetaMask/predict",
         "@MetaMask/social-ai",
         "@unknown",
-        "@MetaMask/metamask-assets"
+        "@MetaMask/card"
       ],
       "codeOwnerBreakdown": {
         "@unknown": 4,
@@ -787,33 +737,10 @@
         "@MetaMask/rewards": 2,
         "@MetaMask/predict": 7,
         "@MetaMask/perps": 8,
-        "@MetaMask/card": 2,
+        "@MetaMask/card": 3,
         "@MetaMask/swaps-engineers": 1,
         "@MetaMask/money-movement": 1,
-        "@MetaMask/earn": 1
-      }
-    },
-    {
-      "component": "EventCard",
-      "instances": 34,
-      "fileCount": 3,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "internal/EventCard",
-      "importSources": [
-        "./internal/EventCard",
-        "./EventCard"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "Card",
-          "confidence": "high"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/predict"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/predict": 34
+        "@MetaMask/earn": 2
       }
     },
     {
@@ -852,33 +779,6 @@
       }
     },
     {
-      "component": "TransactionDetailsRow",
-      "instances": 31,
-      "fileCount": 12,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "Views/confirmations/components/activity/transaction-details-row/transaction-details-row",
-      "importSources": [
-        "../../../../Views/confirmations/components/activity/transaction-details-row/transaction-details-row",
-        "../transaction-details-row/transaction-details-row"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/earn",
-        "@MetaMask/confirmations",
-        "@MetaMask/card"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/earn": 12,
-        "@MetaMask/card": 7,
-        "@MetaMask/confirmations": 12
-      }
-    },
-    {
       "component": "PerpsTokenLogo",
       "instances": 28,
       "fileCount": 28,
@@ -889,9 +789,9 @@
         "../../../UI/Perps/components/PerpsTokenLogo/PerpsTokenLogo",
         "../../Perps/components/PerpsTokenLogo",
         "../../../Perps/components/PerpsTokenLogo",
-        "../../components/PerpsTokenLogo",
         "../PerpsTokenLogo",
         "../PerpsTokenLogo/PerpsTokenLogo",
+        "../../components/PerpsTokenLogo",
         "../../../components/PerpsTokenLogo",
         "../../../../../../UI/Perps/components/PerpsTokenLogo"
       ],
@@ -924,15 +824,11 @@
       "canonicalSource": "components/LimitOrderConfirmationModal/DetailRow",
       "importSources": [
         "(local or re-export)",
+        "../../components/LimitOrderConfirmationModal/DetailRow",
         "../LimitOrderConfirmationModal/DetailRow",
-        "./DetailRow",
-        "../../components/LimitOrderConfirmationModal/DetailRow"
+        "./DetailRow"
       ],
       "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
         {
           "component": "KeyValueRow",
           "confidence": "medium"
@@ -960,8 +856,8 @@
         "./ActivityDetailsLayout",
         "../../components",
         "../../components/ActivityDetailsLayout",
-        "../../../../Views/ActivityDetails/components/ActivityDetailsLayout",
         "../../../../Views/ActivityDetails/components",
+        "../../../../Views/ActivityDetails/components/ActivityDetailsLayout",
         "../../../../../../Views/ActivityDetails/components"
       ],
       "mmdsMatches": [
@@ -1018,28 +914,6 @@
       }
     },
     {
-      "component": "GameCard",
-      "instances": 23,
-      "fileCount": 1,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "internal/EventCardGameParts",
-      "importSources": [
-        "./internal/EventCardGameParts"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "Card",
-          "confidence": "high"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/predict"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/predict": 23
-      }
-    },
-    {
       "component": "CardFormField",
       "instances": 23,
       "fileCount": 9,
@@ -1077,8 +951,8 @@
         "../Ramp/Aggregator/components/SkeletonText",
         "../../../Ramp/Aggregator/components/SkeletonText",
         "./SkeletonText",
-        "../../components/SkeletonText",
-        "../SkeletonText"
+        "../SkeletonText",
+        "../../components/SkeletonText"
       ],
       "mmdsMatches": [
         {
@@ -1103,46 +977,6 @@
         "@unknown": 2,
         "@MetaMask/metamask-assets": 2,
         "@MetaMask/money-movement": 18
-      }
-    },
-    {
-      "component": "PerpsBottomSheetTooltip",
-      "instances": 22,
-      "fileCount": 16,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "Perps/components/PerpsBottomSheetTooltip",
-      "importSources": [
-        "../../Perps/components/PerpsBottomSheetTooltip",
-        "../components/PerpsBottomSheetTooltip",
-        "../../../Perps/components/PerpsBottomSheetTooltip",
-        "../../components/PerpsBottomSheetTooltip",
-        "../../components/PerpsBottomSheetTooltip/PerpsBottomSheetTooltip",
-        "../PerpsBottomSheetTooltip",
-        "../../../components/PerpsBottomSheetTooltip"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BottomSheet",
-          "confidence": "medium"
-        },
-        {
-          "component": "BottomSheetDialog",
-          "confidence": "medium"
-        },
-        {
-          "component": "BottomSheetFooter",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/perps",
-        "@MetaMask/social-ai",
-        "@MetaMask/metamask-assets"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/social-ai": 2,
-        "@MetaMask/perps": 19,
-        "@MetaMask/metamask-assets": 1
       }
     },
     {
@@ -1176,6 +1010,102 @@
       "codeOwnerBreakdown": {
         "@MetaMask/mobile-core-ux": 20,
         "@MetaMask/confirmations": 1
+      }
+    },
+    {
+      "component": "EventCard",
+      "instances": 21,
+      "fileCount": 2,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "internal/EventCard",
+      "importSources": [
+        "./internal/EventCard"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "Card",
+          "confidence": "high"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/predict"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/predict": 21
+      }
+    },
+    {
+      "component": "PerpsBottomSheetTooltip",
+      "instances": 20,
+      "fileCount": 15,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "Perps/components/PerpsBottomSheetTooltip",
+      "importSources": [
+        "../../Perps/components/PerpsBottomSheetTooltip",
+        "../components/PerpsBottomSheetTooltip",
+        "../../../Perps/components/PerpsBottomSheetTooltip",
+        "../PerpsBottomSheetTooltip",
+        "../../components/PerpsBottomSheetTooltip",
+        "../../components/PerpsBottomSheetTooltip/PerpsBottomSheetTooltip",
+        "../../../components/PerpsBottomSheetTooltip"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "BottomSheet",
+          "confidence": "medium"
+        },
+        {
+          "component": "BottomSheetDialog",
+          "confidence": "medium"
+        },
+        {
+          "component": "BottomSheetFooter",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/perps",
+        "@MetaMask/social-ai",
+        "@MetaMask/metamask-assets"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/social-ai": 2,
+        "@MetaMask/perps": 17,
+        "@MetaMask/metamask-assets": 1
+      }
+    },
+    {
+      "component": "GestureHandlerRootView",
+      "instances": 19,
+      "fileCount": 19,
+      "sourceCategory": "platform-primitive",
+      "canonicalSource": "react-native-gesture-handler",
+      "importSources": [
+        "react-native-gesture-handler"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "HeaderRoot",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/social-ai",
+        "@MetaMask/predict",
+        "@unknown",
+        "@MetaMask/mobile-platform",
+        "@MetaMask/web3auth"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/mobile-platform": 1,
+        "@MetaMask/web3auth": 1,
+        "@MetaMask/social-ai": 6,
+        "@unknown": 2,
+        "@MetaMask/mobile-core-ux": 1,
+        "@MetaMask/rewards": 1,
+        "@MetaMask/predict": 5,
+        "@MetaMask/card": 1,
+        "@MetaMask/perps": 1
       }
     },
     {
@@ -1220,42 +1150,8 @@
       }
     },
     {
-      "component": "GestureHandlerRootView",
-      "instances": 18,
-      "fileCount": 18,
-      "sourceCategory": "platform-primitive",
-      "canonicalSource": "react-native-gesture-handler",
-      "importSources": [
-        "react-native-gesture-handler"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "HeaderRoot",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/social-ai",
-        "@MetaMask/predict",
-        "@MetaMask/mobile-platform",
-        "@MetaMask/web3auth",
-        "@unknown"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/mobile-platform": 1,
-        "@MetaMask/web3auth": 1,
-        "@MetaMask/social-ai": 6,
-        "@unknown": 1,
-        "@MetaMask/mobile-core-ux": 1,
-        "@MetaMask/rewards": 1,
-        "@MetaMask/predict": 5,
-        "@MetaMask/card": 1,
-        "@MetaMask/perps": 1
-      }
-    },
-    {
       "component": "SectionHeader",
-      "instances": 18,
+      "instances": 17,
       "fileCount": 9,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "Views/TrendingView/components/SectionHeader",
@@ -1288,33 +1184,10 @@
         "@MetaMask/perps"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 13,
+        "@unknown": 12,
         "@MetaMask/predict": 2,
         "@MetaMask/perps": 1,
         "@MetaMask/swaps-engineers": 2
-      }
-    },
-    {
-      "component": "BankDetailRow",
-      "instances": 18,
-      "fileCount": 2,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "components/BankDetailRow/BankDetailRow",
-      "importSources": [
-        "../../components/BankDetailRow/BankDetailRow",
-        "../../components/BankDetailRow"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/money-movement"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/money-movement": 18
       }
     },
     {
@@ -1456,10 +1329,6 @@
       ],
       "mmdsMatches": [
         {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
-        {
           "component": "KeyValueRow",
           "confidence": "medium"
         }
@@ -1473,6 +1342,45 @@
         "@MetaMask/swaps-engineers": 1,
         "@MetaMask/money-movement": 1,
         "@MetaMask/predict": 13
+      }
+    },
+    {
+      "component": "ProfileVerifiedBadge",
+      "instances": 15,
+      "fileCount": 15,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "UI/SocialFeed/components/ProfileVerifiedBadge",
+      "importSources": [
+        "../../../UI/SocialFeed/components/ProfileVerifiedBadge",
+        "./ProfileVerifiedBadge",
+        "../../../../UI/SocialFeed/components/ProfileVerifiedBadge",
+        "../../../SocialFeed/components/ProfileVerifiedBadge",
+        "../../../../../UI/SocialFeed/components/ProfileVerifiedBadge",
+        "../../../../SocialFeed/components/ProfileVerifiedBadge"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "BadgeCount",
+          "confidence": "medium"
+        },
+        {
+          "component": "BadgeIcon",
+          "confidence": "medium"
+        },
+        {
+          "component": "BadgeNetwork",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/social-ai",
+        "@MetaMask/perps",
+        "@MetaMask/metamask-assets"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/social-ai": 13,
+        "@MetaMask/perps": 1,
+        "@MetaMask/metamask-assets": 1
       }
     },
     {
@@ -1552,8 +1460,8 @@
       "canonicalSource": "components/PredictMarketSkeleton",
       "importSources": [
         "../components/PredictMarketSkeleton",
-        "../../components/PredictMarketSkeleton",
         "../PredictMarketSkeleton",
+        "../../components/PredictMarketSkeleton",
         "../../../../components/PredictMarketSkeleton"
       ],
       "mmdsMatches": [
@@ -1567,6 +1475,67 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/predict": 14
+      }
+    },
+    {
+      "component": "GameCard",
+      "instances": 14,
+      "fileCount": 1,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "internal/EventCardGameParts",
+      "importSources": [
+        "./internal/EventCardGameParts"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "Card",
+          "confidence": "high"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/predict"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/predict": 14
+      }
+    },
+    {
+      "component": "TokenIcon",
+      "instances": 13,
+      "fileCount": 9,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "Views/confirmations/components/token-icon",
+      "importSources": [
+        "../../Base/TokenIcon",
+        "../../../Base/TokenIcon",
+        "../../token-icon",
+        "../../../../../../Views/confirmations/components/token-icon"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "Icon",
+          "confidence": "high"
+        },
+        {
+          "component": "AvatarIcon",
+          "confidence": "medium"
+        },
+        {
+          "component": "AvatarToken",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/confirmations",
+        "@unknown",
+        "@MetaMask/predict",
+        "@MetaMask/swaps-engineers"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 4,
+        "@MetaMask/swaps-engineers": 1,
+        "@MetaMask/confirmations": 6,
+        "@MetaMask/predict": 2
       }
     },
     {
@@ -1586,11 +1555,11 @@
           "confidence": "medium"
         },
         {
-          "component": "BoxRow",
+          "component": "IconAlert",
           "confidence": "medium"
         },
         {
-          "component": "IconAlert",
+          "component": "KeyValueRow",
           "confidence": "medium"
         }
       ],
@@ -1668,42 +1637,65 @@
       }
     },
     {
-      "component": "TokenIcon",
+      "component": "TokenAvatar",
       "instances": 12,
-      "fileCount": 8,
+      "fileCount": 5,
       "sourceCategory": "local-oneoff",
-      "canonicalSource": "Views/confirmations/components/token-icon",
+      "canonicalSource": "TokenAvatar",
       "importSources": [
-        "../../Base/TokenIcon",
-        "../../../Base/TokenIcon",
-        "../../token-icon",
-        "../../../../../../Views/confirmations/components/token-icon"
+        "(local or re-export)",
+        "../TokenAvatar"
       ],
       "mmdsMatches": [
         {
-          "component": "Icon",
-          "confidence": "high"
-        },
-        {
-          "component": "AvatarIcon",
+          "component": "AvatarAccount",
           "confidence": "medium"
         },
         {
-          "component": "AvatarToken",
+          "component": "AvatarBase",
+          "confidence": "medium"
+        },
+        {
+          "component": "AvatarFavicon",
           "confidence": "medium"
         }
       ],
       "codeOwners": [
-        "@MetaMask/confirmations",
-        "@unknown",
-        "@MetaMask/predict",
-        "@MetaMask/swaps-engineers"
+        "@MetaMask/swaps-engineers",
+        "@MetaMask/mobile-core-ux",
+        "@MetaMask/metamask-assets",
+        "@MetaMask/earn"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 4,
-        "@MetaMask/swaps-engineers": 1,
-        "@MetaMask/confirmations": 5,
-        "@MetaMask/predict": 2
+        "@MetaMask/mobile-core-ux": 1,
+        "@MetaMask/metamask-assets": 1,
+        "@MetaMask/swaps-engineers": 9,
+        "@MetaMask/earn": 1
+      }
+    },
+    {
+      "component": "Skeleton",
+      "instances": 12,
+      "fileCount": 7,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "primitives/Skeleton",
+      "importSources": [
+        "(local or re-export)",
+        "../../primitives/Skeleton"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "Skeleton",
+          "confidence": "exact"
+        }
+      ],
+      "codeOwners": [
+        "@unknown",
+        "@MetaMask/predict"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 11,
+        "@MetaMask/predict": 1
       }
     },
     {
@@ -1745,91 +1737,6 @@
       }
     },
     {
-      "component": "NftDetailsInformationRow",
-      "instances": 11,
-      "fileCount": 1,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "NftDetailsInformationRow",
-      "importSources": [
-        "./NftDetailsInformationRow"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/metamask-assets"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/metamask-assets": 11
-      }
-    },
-    {
-      "component": "ActionModal",
-      "instances": 11,
-      "fileCount": 11,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "UI/ActionModal",
-      "importSources": [
-        "../../UI/ActionModal",
-        "../ActionModal",
-        "../../../UI/ActionModal",
-        "../../../../UI/ActionModal",
-        "../../../../../UI/ActionModal"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "ActionListItem",
-          "confidence": "medium"
-        },
-        {
-          "component": "MainActionButton",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@unknown",
-        "@MetaMask/mobile-core-ux",
-        "@MetaMask/web3auth"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/web3auth": 1,
-        "@unknown": 5,
-        "@MetaMask/mobile-core-ux": 5
-      }
-    },
-    {
-      "component": "Identicon",
-      "instances": 11,
-      "fileCount": 8,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "UI/Identicon",
-      "importSources": [
-        "../../UI/Identicon",
-        "../Identicon",
-        "(local or re-export)",
-        "../../../../../../UI/Identicon"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "Icon",
-          "confidence": "high"
-        }
-      ],
-      "codeOwners": [
-        "@unknown",
-        "@MetaMask/money-movement",
-        "@MetaMask/confirmations"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 9,
-        "@MetaMask/money-movement": 1,
-        "@MetaMask/confirmations": 1
-      }
-    },
-    {
       "component": "PropRow",
       "instances": 11,
       "fileCount": 1,
@@ -1839,10 +1746,6 @@
         "(local or re-export)"
       ],
       "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
         {
           "component": "KeyValueRow",
           "confidence": "medium"
@@ -1864,17 +1767,13 @@
       "importSources": [
         "../../../UI/Perps/components/PerpsRowSkeleton",
         "../../../../UI/Perps/components/PerpsRowSkeleton",
-        "../../components/PerpsRowSkeleton",
-        "../PerpsRowSkeleton"
+        "../PerpsRowSkeleton",
+        "../../components/PerpsRowSkeleton"
       ],
       "mmdsMatches": [
         {
           "component": "Skeleton",
           "confidence": "high"
-        },
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
         }
       ],
       "codeOwners": [
@@ -1906,6 +1805,42 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/social-ai": 11
+      }
+    },
+    {
+      "component": "PerpsDirectionButton",
+      "instances": 11,
+      "fileCount": 7,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "UI/Perps/components/PerpsDirectionButton",
+      "importSources": [
+        "../../../../UI/Perps/components/PerpsDirectionButton",
+        "../PerpsDirectionButton",
+        "../../components/PerpsDirectionButton",
+        "../../../Perps/components/PerpsDirectionButton",
+        "../../../../components/PerpsDirectionButton"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "Button",
+          "confidence": "high"
+        },
+        {
+          "component": "ButtonAnimated",
+          "confidence": "medium"
+        },
+        {
+          "component": "ButtonBase",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/perps",
+        "@MetaMask/social-ai"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/social-ai": 4,
+        "@MetaMask/perps": 7
       }
     },
     {
@@ -1988,10 +1923,6 @@
         {
           "component": "Card",
           "confidence": "high"
-        },
-        {
-          "component": "BoxColumn",
-          "confidence": "medium"
         }
       ],
       "codeOwners": [
@@ -1999,6 +1930,78 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/card": 11
+      }
+    },
+    {
+      "component": "ActionModal",
+      "instances": 10,
+      "fileCount": 10,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "UI/ActionModal",
+      "importSources": [
+        "../../UI/ActionModal",
+        "../ActionModal",
+        "../../../UI/ActionModal",
+        "../../../../UI/ActionModal",
+        "../../../../../UI/ActionModal"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "ActionListItem",
+          "confidence": "medium"
+        },
+        {
+          "component": "MainActionButton",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/mobile-core-ux",
+        "@unknown",
+        "@MetaMask/web3auth"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/web3auth": 1,
+        "@unknown": 4,
+        "@MetaMask/mobile-core-ux": 5
+      }
+    },
+    {
+      "component": "MoneyBalanceIcon",
+      "instances": 10,
+      "fileCount": 10,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "images/money-balance.svg",
+      "importSources": [
+        "../../../../images/money-balance.svg",
+        "../../../../../images/money-balance.svg",
+        "../../../../../../images/money-balance.svg"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "Icon",
+          "confidence": "high"
+        },
+        {
+          "component": "AvatarIcon",
+          "confidence": "medium"
+        },
+        {
+          "component": "BadgeIcon",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/card",
+        "@MetaMask/earn",
+        "@unknown",
+        "@MetaMask/confirmations"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 1,
+        "@MetaMask/earn": 2,
+        "@MetaMask/card": 6,
+        "@MetaMask/confirmations": 1
       }
     },
     {
@@ -2063,28 +2066,6 @@
       }
     },
     {
-      "component": "ConfirmOrderRow",
-      "instances": 10,
-      "fileCount": 1,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "(local)",
-      "importSources": [
-        "(local or re-export)"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/swaps-engineers"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/swaps-engineers": 10
-      }
-    },
-    {
       "component": "TokenDetailsListItem",
       "instances": 10,
       "fileCount": 2,
@@ -2115,19 +2096,18 @@
       }
     },
     {
-      "component": "GasFeesDetailsRow",
+      "component": "InfoRowSkeleton",
       "instances": 10,
-      "fileCount": 10,
+      "fileCount": 4,
       "sourceCategory": "local-oneoff",
-      "canonicalSource": "components/rows/transactions/gas-fee-details-row",
+      "canonicalSource": "UI/info-row/info-row",
       "importSources": [
-        "../../rows/transactions/gas-fee-details-row",
-        "../../../../components/rows/transactions/gas-fee-details-row"
+        "../../UI/info-row/info-row"
       ],
       "mmdsMatches": [
         {
-          "component": "BoxRow",
-          "confidence": "medium"
+          "component": "Skeleton",
+          "confidence": "high"
         }
       ],
       "codeOwners": [
@@ -2210,6 +2190,39 @@
       }
     },
     {
+      "component": "TrendingTokenLogo",
+      "instances": 9,
+      "fileCount": 9,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "UI/Trending/components/TrendingTokenLogo",
+      "importSources": [
+        "../Trending/components/TrendingTokenLogo",
+        "../../Trending/components/TrendingTokenLogo",
+        "../../../../UI/Trending/components/TrendingTokenLogo",
+        "../TrendingTokenLogo",
+        "../../../Trending/components/TrendingTokenLogo",
+        "../../../../Trending/components/TrendingTokenLogo"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "AvatarToken",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@unknown",
+        "@MetaMask/rewards",
+        "@MetaMask/swaps-engineers",
+        "@MetaMask/metamask-assets"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 4,
+        "@MetaMask/rewards": 3,
+        "@MetaMask/swaps-engineers": 1,
+        "@MetaMask/metamask-assets": 1
+      }
+    },
+    {
       "component": "RootStack",
       "instances": 9,
       "fileCount": 3,
@@ -2231,6 +2244,47 @@
       "codeOwnerBreakdown": {
         "@MetaMask/money-movement": 6,
         "@MetaMask/card": 3
+      }
+    },
+    {
+      "component": "MarketingMomentTitle",
+      "instances": 9,
+      "fileCount": 7,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "UI/MarketingMomentTitle",
+      "importSources": [
+        "../MarketingMomentTitle",
+        "../../../UI/MarketingMomentTitle",
+        "../../../MarketingMomentTitle",
+        "../../../../MarketingMomentTitle"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "TitleAlert",
+          "confidence": "medium"
+        },
+        {
+          "component": "TitleHub",
+          "confidence": "medium"
+        },
+        {
+          "component": "TitleStandard",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/social-ai",
+        "@MetaMask/rewards",
+        "@MetaMask/card",
+        "@unknown",
+        "@MetaMask/universal-kyc"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 1,
+        "@MetaMask/social-ai": 3,
+        "@MetaMask/rewards": 2,
+        "@MetaMask/universal-kyc": 1,
+        "@MetaMask/card": 2
       }
     },
     {
@@ -2264,28 +2318,35 @@
       }
     },
     {
-      "component": "Skeleton",
+      "component": "TrendingTokensSkeleton",
       "instances": 9,
-      "fileCount": 6,
+      "fileCount": 7,
       "sourceCategory": "local-oneoff",
-      "canonicalSource": "primitives/Skeleton",
+      "canonicalSource": "UI/Trending/components/TrendingTokenSkeleton/TrendingTokensSkeleton",
       "importSources": [
-        "(local or re-export)",
-        "../../primitives/Skeleton"
+        "../../../UI/Trending/components/TrendingTokenSkeleton/TrendingTokensSkeleton",
+        "../../../../UI/Trending/components/TrendingTokenSkeleton/TrendingTokensSkeleton",
+        "../../components/TrendingTokenSkeleton/TrendingTokensSkeleton",
+        "../../../Trending/components/TrendingTokenSkeleton/TrendingTokensSkeleton",
+        "../../../../Trending/components/TrendingTokenSkeleton/TrendingTokensSkeleton"
       ],
       "mmdsMatches": [
         {
           "component": "Skeleton",
-          "confidence": "exact"
+          "confidence": "high"
         }
       ],
       "codeOwners": [
         "@unknown",
-        "@MetaMask/predict"
+        "@MetaMask/metamask-assets",
+        "@MetaMask/mobile-core-ux",
+        "@MetaMask/swaps-engineers"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 8,
-        "@MetaMask/predict": 1
+        "@MetaMask/mobile-core-ux": 1,
+        "@unknown": 4,
+        "@MetaMask/swaps-engineers": 1,
+        "@MetaMask/metamask-assets": 3
       }
     },
     {
@@ -2359,42 +2420,6 @@
       }
     },
     {
-      "component": "MoneyBalanceIcon",
-      "instances": 9,
-      "fileCount": 9,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "images/money-balance.svg",
-      "importSources": [
-        "../../../../images/money-balance.svg",
-        "../../../../../images/money-balance.svg",
-        "../../../../../../images/money-balance.svg"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "Icon",
-          "confidence": "high"
-        },
-        {
-          "component": "AvatarIcon",
-          "confidence": "medium"
-        },
-        {
-          "component": "BadgeIcon",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/card",
-        "@MetaMask/earn",
-        "@unknown"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 1,
-        "@MetaMask/earn": 2,
-        "@MetaMask/card": 6
-      }
-    },
-    {
       "component": "TrendingTokenRowItem",
       "instances": 9,
       "fileCount": 7,
@@ -2414,10 +2439,6 @@
           "confidence": "medium"
         },
         {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
-        {
           "component": "ListItem",
           "confidence": "medium"
         }
@@ -2433,6 +2454,36 @@
         "@unknown": 6,
         "@MetaMask/swaps-engineers": 1,
         "@MetaMask/metamask-assets": 1
+      }
+    },
+    {
+      "component": "PerpsMarketRowItem",
+      "instances": 9,
+      "fileCount": 7,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "UI/Perps/components/PerpsMarketRowItem/PerpsMarketRowItem",
+      "importSources": [
+        "../../../../UI/Perps/components/PerpsMarketRowItem",
+        "../../../../UI/Perps/components/PerpsMarketRowItem/PerpsMarketRowItem",
+        "../PerpsMarketRowItem",
+        "../../../../../UI/Perps/components/PerpsMarketRowItem/PerpsMarketRowItem",
+        "../../../../Perps/components/PerpsMarketRowItem/PerpsMarketRowItem"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "ListItem",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/perps",
+        "@unknown",
+        "@MetaMask/metamask-assets"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/perps": 5,
+        "@unknown": 2,
+        "@MetaMask/metamask-assets": 2
       }
     },
     {
@@ -2480,15 +2531,15 @@
       ],
       "mmdsMatches": [
         {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
-        {
           "component": "KeyValueRow",
           "confidence": "medium"
         },
         {
           "component": "SectionDivider",
+          "confidence": "medium"
+        },
+        {
+          "component": "SectionHeader",
           "confidence": "medium"
         }
       ],
@@ -2566,72 +2617,14 @@
       }
     },
     {
-      "component": "SharedOutcomeRow",
-      "instances": 9,
-      "fileCount": 3,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "shared/ui",
-      "importSources": [
-        "../shared/ui",
-        "../../shared/ui"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/predict"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/predict": 9
-      }
-    },
-    {
-      "component": "PerpsDirectionButton",
-      "instances": 9,
-      "fileCount": 6,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "Perps/components/PerpsDirectionButton",
-      "importSources": [
-        "../../components/PerpsDirectionButton",
-        "../PerpsDirectionButton",
-        "../../../Perps/components/PerpsDirectionButton",
-        "../../../../components/PerpsDirectionButton"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "Button",
-          "confidence": "high"
-        },
-        {
-          "component": "ButtonAnimated",
-          "confidence": "medium"
-        },
-        {
-          "component": "ButtonBase",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/perps",
-        "@MetaMask/social-ai"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/perps": 7,
-        "@MetaMask/social-ai": 2
-      }
-    },
-    {
       "component": "LivePriceHeader",
       "instances": 9,
       "fileCount": 8,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "components/LivePriceDisplay/LivePriceHeader",
       "importSources": [
-        "../../components/LivePriceDisplay/LivePriceHeader",
         "../LivePriceDisplay/LivePriceHeader",
+        "../../components/LivePriceDisplay/LivePriceHeader",
         "../../../components/LivePriceDisplay/LivePriceHeader"
       ],
       "mmdsMatches": [
@@ -2753,109 +2746,6 @@
       }
     },
     {
-      "component": "AntIcon",
-      "instances": 8,
-      "fileCount": 3,
-      "sourceCategory": "platform-primitive",
-      "canonicalSource": "react-native-vector-icons/AntDesign",
-      "importSources": [
-        "react-native-vector-icons/AntDesign"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "Icon",
-          "confidence": "high"
-        },
-        {
-          "component": "AvatarIcon",
-          "confidence": "medium"
-        },
-        {
-          "component": "BadgeIcon",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@unknown"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 8
-      }
-    },
-    {
-      "component": "TrendingTokenLogo",
-      "instances": 8,
-      "fileCount": 8,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "UI/Trending/components/TrendingTokenLogo",
-      "importSources": [
-        "../Trending/components/TrendingTokenLogo",
-        "../../Trending/components/TrendingTokenLogo",
-        "../../../../UI/Trending/components/TrendingTokenLogo",
-        "../TrendingTokenLogo",
-        "../../../Trending/components/TrendingTokenLogo",
-        "../../../../Trending/components/TrendingTokenLogo"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "AvatarToken",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@unknown",
-        "@MetaMask/rewards",
-        "@MetaMask/swaps-engineers",
-        "@MetaMask/metamask-assets"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 3,
-        "@MetaMask/rewards": 3,
-        "@MetaMask/swaps-engineers": 1,
-        "@MetaMask/metamask-assets": 1
-      }
-    },
-    {
-      "component": "MarketingMomentTitle",
-      "instances": 8,
-      "fileCount": 6,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "UI/MarketingMomentTitle",
-      "importSources": [
-        "../MarketingMomentTitle",
-        "../../../UI/MarketingMomentTitle",
-        "../../../MarketingMomentTitle"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "TitleAlert",
-          "confidence": "medium"
-        },
-        {
-          "component": "TitleHub",
-          "confidence": "medium"
-        },
-        {
-          "component": "TitleStandard",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/social-ai",
-        "@MetaMask/rewards",
-        "@unknown",
-        "@MetaMask/universal-kyc",
-        "@MetaMask/card"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 1,
-        "@MetaMask/social-ai": 3,
-        "@MetaMask/rewards": 2,
-        "@MetaMask/universal-kyc": 1,
-        "@MetaMask/card": 1
-      }
-    },
-    {
       "component": "Section",
       "instances": 8,
       "fileCount": 1,
@@ -2879,43 +2769,6 @@
       ],
       "codeOwnerBreakdown": {
         "@unknown": 8
-      }
-    },
-    {
-      "component": "TokenAvatar",
-      "instances": 8,
-      "fileCount": 5,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "TokenAvatar",
-      "importSources": [
-        "(local or re-export)",
-        "../TokenAvatar"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "AvatarAccount",
-          "confidence": "medium"
-        },
-        {
-          "component": "AvatarBase",
-          "confidence": "medium"
-        },
-        {
-          "component": "AvatarFavicon",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/swaps-engineers",
-        "@MetaMask/mobile-core-ux",
-        "@MetaMask/metamask-assets",
-        "@MetaMask/earn"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/mobile-core-ux": 1,
-        "@MetaMask/metamask-assets": 1,
-        "@MetaMask/swaps-engineers": 5,
-        "@MetaMask/earn": 1
       }
     },
     {
@@ -2965,10 +2818,6 @@
       ],
       "mmdsMatches": [
         {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
-        {
           "component": "KeyValueRow",
           "confidence": "medium"
         }
@@ -2992,10 +2841,6 @@
         "(local or re-export)"
       ],
       "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
         {
           "component": "KeyValueRow",
           "confidence": "medium"
@@ -3021,10 +2866,6 @@
         "(local or re-export)"
       ],
       "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
         {
           "component": "KeyValueRow",
           "confidence": "medium"
@@ -3074,10 +2915,6 @@
       ],
       "mmdsMatches": [
         {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
-        {
           "component": "KeyValueRow",
           "confidence": "medium"
         }
@@ -3089,28 +2926,6 @@
       "codeOwnerBreakdown": {
         "@MetaMask/perps": 4,
         "@MetaMask/predict": 4
-      }
-    },
-    {
-      "component": "TooltipLabel",
-      "instances": 8,
-      "fileCount": 1,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "TooltipLabel",
-      "importSources": [
-        "../TooltipLabel"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "Label",
-          "confidence": "high"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/swaps-engineers"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/swaps-engineers": 8
       }
     },
     {
@@ -3152,69 +2967,32 @@
       }
     },
     {
-      "component": "CardList",
+      "component": "Identicon",
       "instances": 7,
       "fileCount": 6,
       "sourceCategory": "local-oneoff",
-      "canonicalSource": "Views/TrendingView/components/CardList",
+      "canonicalSource": "UI/Identicon",
       "importSources": [
-        "../components/CardList",
-        "./CardList",
-        "../../../../Views/TrendingView/components/CardList"
+        "../../UI/Identicon",
+        "../Identicon",
+        "(local or re-export)",
+        "../../../../../../UI/Identicon"
       ],
       "mmdsMatches": [
         {
-          "component": "Card",
-          "confidence": "high"
-        },
-        {
-          "component": "ActionListItem",
-          "confidence": "medium"
-        },
-        {
-          "component": "ListItem",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@unknown",
-        "@MetaMask/swaps-engineers"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 6,
-        "@MetaMask/swaps-engineers": 1
-      }
-    },
-    {
-      "component": "TrendingTokensSkeleton",
-      "instances": 7,
-      "fileCount": 6,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "UI/Trending/components/TrendingTokenSkeleton/TrendingTokensSkeleton",
-      "importSources": [
-        "../../../UI/Trending/components/TrendingTokenSkeleton/TrendingTokensSkeleton",
-        "../../../../UI/Trending/components/TrendingTokenSkeleton/TrendingTokensSkeleton",
-        "../../components/TrendingTokenSkeleton/TrendingTokensSkeleton",
-        "../../../Trending/components/TrendingTokenSkeleton/TrendingTokensSkeleton",
-        "../../../../Trending/components/TrendingTokenSkeleton/TrendingTokensSkeleton"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "Skeleton",
+          "component": "Icon",
           "confidence": "high"
         }
       ],
       "codeOwners": [
         "@unknown",
-        "@MetaMask/metamask-assets",
-        "@MetaMask/mobile-core-ux",
-        "@MetaMask/swaps-engineers"
+        "@MetaMask/money-movement",
+        "@MetaMask/confirmations"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/mobile-core-ux": 1,
-        "@unknown": 3,
-        "@MetaMask/swaps-engineers": 1,
-        "@MetaMask/metamask-assets": 2
+        "@unknown": 5,
+        "@MetaMask/money-movement": 1,
+        "@MetaMask/confirmations": 1
       }
     },
     {
@@ -3384,11 +3162,11 @@
           "confidence": "medium"
         },
         {
-          "component": "BoxRow",
+          "component": "KeyValueRow",
           "confidence": "medium"
         },
         {
-          "component": "KeyValueRow",
+          "component": "ListItem",
           "confidence": "medium"
         }
       ],
@@ -3433,8 +3211,8 @@
       "canonicalSource": "Earn/components/EarnMaintenanceBanner",
       "importSources": [
         "../../../Earn/components/EarnMaintenanceBanner",
-        "../../components/EarnMaintenanceBanner",
-        "../EarnMaintenanceBanner"
+        "../EarnMaintenanceBanner",
+        "../../components/EarnMaintenanceBanner"
       ],
       "mmdsMatches": [
         {
@@ -3477,14 +3255,36 @@
       }
     },
     {
+      "component": "FeeRow",
+      "instances": 7,
+      "fileCount": 2,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "(local)",
+      "importSources": [
+        "(local or re-export)"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "KeyValueRow",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/predict"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/predict": 7
+      }
+    },
+    {
       "component": "PerpsRebateBanner",
       "instances": 7,
       "fileCount": 7,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "components/PerpsRebateBanner",
       "importSources": [
-        "../../components/PerpsRebateBanner",
         "../PerpsRebateBanner",
+        "../../components/PerpsRebateBanner",
         "../../../../components/PerpsRebateBanner"
       ],
       "mmdsMatches": [
@@ -3511,9 +3311,9 @@
       "sourceCategory": "local-oneoff",
       "canonicalSource": "components/LimitOrderConfirmationModal/TokenAmountValue",
       "importSources": [
+        "../../components/LimitOrderConfirmationModal/TokenAmountValue",
         "../LimitOrderConfirmationModal/TokenAmountValue",
-        "./TokenAmountValue",
-        "../../components/LimitOrderConfirmationModal/TokenAmountValue"
+        "./TokenAmountValue"
       ],
       "mmdsMatches": [
         {
@@ -3529,29 +3329,25 @@
       }
     },
     {
-      "component": "InfoRowSkeleton",
+      "component": "TooltipLabel",
       "instances": 7,
-      "fileCount": 4,
+      "fileCount": 1,
       "sourceCategory": "local-oneoff",
-      "canonicalSource": "UI/info-row/info-row",
+      "canonicalSource": "TooltipLabel",
       "importSources": [
-        "../../UI/info-row/info-row"
+        "../TooltipLabel"
       ],
       "mmdsMatches": [
         {
-          "component": "Skeleton",
+          "component": "Label",
           "confidence": "high"
-        },
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
         }
       ],
       "codeOwners": [
-        "@MetaMask/confirmations"
+        "@MetaMask/swaps-engineers"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/confirmations": 7
+        "@MetaMask/swaps-engineers": 7
       }
     },
     {
@@ -3582,28 +3378,6 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/confirmations": 7
-      }
-    },
-    {
-      "component": "OrderDataRow",
-      "instances": 7,
-      "fileCount": 1,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "OrderDataRow",
-      "importSources": [
-        "./OrderDataRow"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/predict"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/predict": 7
       }
     },
     {
@@ -3738,28 +3512,6 @@
       }
     },
     {
-      "component": "QuickBuyQuoteDetailRow",
-      "instances": 6,
-      "fileCount": 1,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "components/QuickBuyQuoteDetailRow",
-      "importSources": [
-        "./components/QuickBuyQuoteDetailRow"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/swaps-engineers"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/swaps-engineers": 6
-      }
-    },
-    {
       "component": "MembershipVipBadge",
       "instances": 6,
       "fileCount": 6,
@@ -3798,6 +3550,40 @@
       }
     },
     {
+      "component": "CardList",
+      "instances": 6,
+      "fileCount": 5,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "Views/TrendingView/components/CardList",
+      "importSources": [
+        "../components/CardList",
+        "./CardList",
+        "../../../../Views/TrendingView/components/CardList"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "Card",
+          "confidence": "high"
+        },
+        {
+          "component": "ActionListItem",
+          "confidence": "medium"
+        },
+        {
+          "component": "ListItem",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@unknown",
+        "@MetaMask/swaps-engineers"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 5,
+        "@MetaMask/swaps-engineers": 1
+      }
+    },
+    {
       "component": "ProfileRow",
       "instances": 6,
       "fileCount": 1,
@@ -3807,10 +3593,6 @@
         "./ProfileRow"
       ],
       "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
         {
           "component": "KeyValueRow",
           "confidence": "medium"
@@ -3906,50 +3688,6 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/social-ai": 6
-      }
-    },
-    {
-      "component": "ManageProfileNavRow",
-      "instances": 6,
-      "fileCount": 1,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "components/ManageProfileNavRow",
-      "importSources": [
-        "./components/ManageProfileNavRow"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/accounts-engineers"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/accounts-engineers": 6
-      }
-    },
-    {
-      "component": "SettingsToggleRow",
-      "instances": 6,
-      "fileCount": 2,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "components/SettingsToggleRow",
-      "importSources": [
-        "../components/SettingsToggleRow"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/mobile-core-ux"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/mobile-core-ux": 6
       }
     },
     {
@@ -4053,8 +3791,8 @@
       "canonicalSource": "UI/Perps/components/PerpsServiceInterruptionBanner",
       "importSources": [
         "../../../../UI/Perps/components/PerpsServiceInterruptionBanner",
-        "../../components/PerpsServiceInterruptionBanner",
-        "../PerpsServiceInterruptionBanner"
+        "../PerpsServiceInterruptionBanner",
+        "../../components/PerpsServiceInterruptionBanner"
       ],
       "mmdsMatches": [
         {
@@ -4097,28 +3835,6 @@
       }
     },
     {
-      "component": "CampaignLeaderboardEntryRow",
-      "instances": 6,
-      "fileCount": 3,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "CampaignLeaderboard",
-      "importSources": [
-        "./CampaignLeaderboard"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/rewards"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/rewards": 6
-      }
-    },
-    {
       "component": "SelectedRow",
       "instances": 6,
       "fileCount": 1,
@@ -4128,10 +3844,6 @@
         "(local or re-export)"
       ],
       "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
         {
           "component": "KeyValueRow",
           "confidence": "medium"
@@ -4152,8 +3864,8 @@
       "canonicalSource": "components/ListItemColumnEnd",
       "importSources": [
         "./ListItemColumnEnd",
-        "../../components/ListItemColumnEnd",
-        "../ListItemColumnEnd"
+        "../ListItemColumnEnd",
+        "../../components/ListItemColumnEnd"
       ],
       "mmdsMatches": [
         {
@@ -4165,7 +3877,7 @@
           "confidence": "medium"
         },
         {
-          "component": "BoxColumn",
+          "component": "ListItemMultiSelect",
           "confidence": "medium"
         }
       ],
@@ -4183,8 +3895,8 @@
       "sourceCategory": "local-oneoff",
       "canonicalSource": "components/PerpsSlider",
       "importSources": [
-        "../../components/PerpsSlider",
         "../PerpsSlider",
+        "../../components/PerpsSlider",
         "../../../../components/PerpsSlider"
       ],
       "mmdsMatches": [
@@ -4215,11 +3927,11 @@
           "confidence": "medium"
         },
         {
-          "component": "BoxRow",
+          "component": "KeyValueRow",
           "confidence": "medium"
         },
         {
-          "component": "KeyValueRow",
+          "component": "MainActionButton",
           "confidence": "medium"
         }
       ],
@@ -4339,6 +4051,34 @@
       }
     },
     {
+      "component": "ApySection",
+      "instances": 6,
+      "fileCount": 2,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "(local)",
+      "importSources": [
+        "(local or re-export)"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "SectionDivider",
+          "confidence": "medium"
+        },
+        {
+          "component": "SectionHeader",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/earn",
+        "@MetaMask/confirmations"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/earn": 3,
+        "@MetaMask/confirmations": 3
+      }
+    },
+    {
       "component": "StaticSkeleton",
       "instances": 6,
       "fileCount": 1,
@@ -4373,10 +4113,6 @@
         {
           "component": "Skeleton",
           "confidence": "high"
-        },
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
         }
       ],
       "codeOwners": [
@@ -4384,32 +4120,6 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/swaps-engineers": 6
-      }
-    },
-    {
-      "component": "DetailsRow",
-      "instances": 6,
-      "fileCount": 1,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "(local)",
-      "importSources": [
-        "(local or re-export)"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
-        {
-          "component": "KeyValueRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/predict"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/predict": 6
       }
     },
     {
@@ -4520,14 +4230,6 @@
         {
           "component": "Box",
           "confidence": "high"
-        },
-        {
-          "component": "BoxColumn",
-          "confidence": "medium"
-        },
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
         }
       ],
       "codeOwners": [
@@ -4535,6 +4237,40 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/metamask-assets": 5
+      }
+    },
+    {
+      "component": "ActivityListItemRow",
+      "instances": 5,
+      "fileCount": 5,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "UI/ActivityListItemRow/ActivityListItemRow",
+      "importSources": [
+        "../../UI/ActivityListItemRow/ActivityListItemRow",
+        "../ActivityListItemRow/ActivityListItemRow",
+        "../../../ActivityListItemRow/ActivityListItemRow"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "ActionListItem",
+          "confidence": "medium"
+        },
+        {
+          "component": "ListItem",
+          "confidence": "medium"
+        },
+        {
+          "component": "ListItemMultiSelect",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/mobile-core-ux",
+        "@MetaMask/metamask-assets"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/mobile-core-ux": 4,
+        "@MetaMask/metamask-assets": 1
       }
     },
     {
@@ -4558,6 +4294,36 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/web3auth": 5
+      }
+    },
+    {
+      "component": "TopTradersSection",
+      "instances": 5,
+      "fileCount": 4,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "Homepage/Sections/TopTraders/TopTradersSection",
+      "importSources": [
+        "./Sections/TopTraders",
+        "../../Homepage/Sections/TopTraders/TopTradersSection",
+        "./Sections/TopTradersSection"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "SectionDivider",
+          "confidence": "medium"
+        },
+        {
+          "component": "SectionHeader",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/mobile-core-ux",
+        "@unknown"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/mobile-core-ux": 3,
+        "@unknown": 2
       }
     },
     {
@@ -4808,39 +4574,6 @@
       }
     },
     {
-      "component": "ExploreSectionList",
-      "instances": 5,
-      "fileCount": 5,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "Views/TrendingView/components/ExploreSectionList",
-      "importSources": [
-        "../components/ExploreSectionList",
-        "../../../../Views/TrendingView/components/ExploreSectionList"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "ListItem",
-          "confidence": "medium"
-        },
-        {
-          "component": "SectionDivider",
-          "confidence": "medium"
-        },
-        {
-          "component": "SectionHeader",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@unknown",
-        "@MetaMask/swaps-engineers"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 4,
-        "@MetaMask/swaps-engineers": 1
-      }
-    },
-    {
       "component": "TraderHeaderIdentity",
       "instances": 5,
       "fileCount": 5,
@@ -4883,10 +4616,6 @@
         "../../TraderProfileView/components/PositionRow"
       ],
       "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
         {
           "component": "KeyValueRow",
           "confidence": "medium"
@@ -5271,10 +5000,6 @@
       ],
       "mmdsMatches": [
         {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
-        {
           "component": "Skeleton",
           "confidence": "medium"
         }
@@ -5284,33 +5009,6 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/confirmations": 5
-      }
-    },
-    {
-      "component": "PerpsMarketRowItem",
-      "instances": 5,
-      "fileCount": 3,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "UI/Perps/components/PerpsMarketRowItem",
-      "importSources": [
-        "../../../../UI/Perps/components/PerpsMarketRowItem",
-        "../PerpsMarketRowItem"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
-        {
-          "component": "ListItem",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/perps"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/perps": 5
       }
     },
     {
@@ -5374,25 +5072,26 @@
       }
     },
     {
-      "component": "VipTierDetailRow",
+      "component": "WatchlistAnimatedRow",
       "instances": 5,
-      "fileCount": 1,
+      "fileCount": 2,
       "sourceCategory": "local-oneoff",
-      "canonicalSource": "(local)",
+      "canonicalSource": "components/WatchlistAnimatedRow",
       "importSources": [
-        "(local or re-export)"
+        "./components/WatchlistAnimatedRow",
+        "./WatchlistAnimatedRow"
       ],
       "mmdsMatches": [
         {
-          "component": "BoxRow",
+          "component": "ButtonAnimated",
           "confidence": "medium"
         }
       ],
       "codeOwners": [
-        "@MetaMask/rewards"
+        "@unknown"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/rewards": 5
+        "@unknown": 5
       }
     },
     {
@@ -5428,36 +5127,6 @@
       }
     },
     {
-      "component": "PerpsHomeSectionList",
-      "instances": 5,
-      "fileCount": 2,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "components/PerpsHomeSectionList",
-      "importSources": [
-        "../../components/PerpsHomeSectionList"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "ListItem",
-          "confidence": "medium"
-        },
-        {
-          "component": "SectionDivider",
-          "confidence": "medium"
-        },
-        {
-          "component": "SectionHeader",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/perps"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/perps": 5
-      }
-    },
-    {
       "component": "StatItem",
       "instances": 5,
       "fileCount": 1,
@@ -5488,29 +5157,33 @@
       }
     },
     {
-      "component": "ActivityRowView",
+      "component": "PerpsHomeSectionList",
       "instances": 5,
-      "fileCount": 5,
+      "fileCount": 2,
       "sourceCategory": "local-oneoff",
-      "canonicalSource": "Money/components/MoneyActivityItem/ActivityRowView",
+      "canonicalSource": "components/PerpsHomeSectionList",
       "importSources": [
-        "../MoneyActivityItem/ActivityRowView",
-        "./ActivityRowView",
-        "../../../Money/components/MoneyActivityItem/ActivityRowView"
+        "../../components/PerpsHomeSectionList"
       ],
       "mmdsMatches": [
         {
-          "component": "BoxRow",
+          "component": "ListItem",
+          "confidence": "medium"
+        },
+        {
+          "component": "SectionDivider",
+          "confidence": "medium"
+        },
+        {
+          "component": "SectionHeader",
           "confidence": "medium"
         }
       ],
       "codeOwners": [
-        "@MetaMask/earn",
-        "@MetaMask/card"
+        "@MetaMask/perps"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/earn": 4,
-        "@MetaMask/card": 1
+        "@MetaMask/perps": 5
       }
     },
     {
@@ -5559,10 +5232,6 @@
         "../../../UI/info-row/divider"
       ],
       "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
         {
           "component": "SectionDivider",
           "confidence": "medium"
@@ -5616,10 +5285,6 @@
         {
           "component": "Skeleton",
           "confidence": "high"
-        },
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
         }
       ],
       "codeOwners": [
@@ -5640,10 +5305,6 @@
         "../../../../components/rows/transactions/hero-row"
       ],
       "mmdsMatches": [
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        },
         {
           "component": "KeyValueRow",
           "confidence": "medium"
@@ -5672,33 +5333,6 @@
         },
         {
           "component": "BadgeNetwork",
-          "confidence": "medium"
-        },
-        {
-          "component": "BoxRow",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/confirmations"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/confirmations": 5
-      }
-    },
-    {
-      "component": "AdvancedDetailsRow",
-      "instances": 5,
-      "fileCount": 5,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "rows/transactions/advanced-details-row/advanced-details-row",
-      "importSources": [
-        "../../rows/transactions/advanced-details-row",
-        "../../rows/transactions/advanced-details-row/advanced-details-row"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "BoxRow",
           "confidence": "medium"
         }
       ],
@@ -5795,8 +5429,8 @@
   "futureDSCandidates": [
     {
       "component": "View",
-      "instances": 2552,
-      "fileCount": 779,
+      "instances": 2513,
+      "fileCount": 781,
       "sourceCategory": "mixed",
       "canonicalSource": "UI/primitives/View",
       "importSources": [
@@ -5815,25 +5449,25 @@
         "@MetaMask/metamask-assets"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 637,
+        "@unknown": 600,
         "@MetaMask/product-safety": 16,
-        "@MetaMask/core-platform": 38,
-        "@MetaMask/wallet-integrations": 15,
+        "@MetaMask/wallet-integrations": 14,
         "@MetaMask/web3auth": 8,
         "@MetaMask/mobile-core-ux": 205,
         "@MetaMask/engagement": 48,
-        "@MetaMask/metamask-assets": 199,
+        "@MetaMask/metamask-assets": 205,
         "@MetaMask/mobile-platform": 9,
+        "@MetaMask/social-ai": 175,
         "@MetaMask/money-movement": 188,
         "@MetaMask/networks": 4,
+        "@MetaMask/core-platform": 38,
         "@MetaMask/transactions": 7,
-        "@MetaMask/social-ai": 174,
         "@MetaMask/accounts-engineers": 78,
-        "@MetaMask/earn": 177,
+        "@MetaMask/earn": 173,
         "@MetaMask/rewards": 20,
-        "@MetaMask/swaps-engineers": 39,
+        "@MetaMask/swaps-engineers": 37,
         "@MetaMask/predict": 68,
-        "@MetaMask/perps": 328,
+        "@MetaMask/perps": 326,
         "@MetaMask/confirmations": 256,
         "@MetaMask/card": 38
       }
@@ -5859,8 +5493,8 @@
     },
     {
       "component": "TouchableOpacity",
-      "instances": 348,
-      "fileCount": 263,
+      "instances": 334,
+      "fileCount": 257,
       "sourceCategory": "platform-primitive",
       "canonicalSource": "react-native",
       "importSources": [
@@ -5871,36 +5505,36 @@
       "codeOwners": [
         "@unknown",
         "@MetaMask/metamask-assets",
-        "@MetaMask/confirmations",
         "@MetaMask/predict",
+        "@MetaMask/confirmations",
         "@MetaMask/money-movement"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 81,
+        "@unknown": 72,
         "@MetaMask/product-safety": 3,
-        "@MetaMask/core-platform": 7,
         "@MetaMask/wallet-integrations": 1,
         "@MetaMask/mobile-core-ux": 22,
         "@MetaMask/web3auth": 4,
         "@MetaMask/metamask-assets": 30,
+        "@MetaMask/core-platform": 7,
         "@MetaMask/transactions": 2,
         "@MetaMask/engagement": 3,
         "@MetaMask/accounts-engineers": 22,
-        "@MetaMask/rewards": 8,
-        "@MetaMask/swaps-engineers": 21,
-        "@MetaMask/predict": 26,
+        "@MetaMask/rewards": 7,
+        "@MetaMask/swaps-engineers": 22,
+        "@MetaMask/predict": 28,
         "@MetaMask/confirmations": 27,
         "@MetaMask/social-ai": 10,
         "@MetaMask/earn": 13,
         "@MetaMask/money-movement": 26,
         "@MetaMask/perps": 19,
-        "@MetaMask/card": 23
+        "@MetaMask/card": 16
       }
     },
     {
       "component": "ScrollView",
-      "instances": 278,
-      "fileCount": 263,
+      "instances": 284,
+      "fileCount": 270,
       "sourceCategory": "platform-primitive",
       "canonicalSource": "react-native",
       "importSources": [
@@ -5916,35 +5550,36 @@
         "@MetaMask/predict"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 57,
+        "@unknown": 55,
         "@MetaMask/product-safety": 2,
-        "@MetaMask/core-platform": 5,
         "@MetaMask/web3auth": 11,
         "@MetaMask/wallet-integrations": 2,
         "@MetaMask/mobile-core-ux": 15,
-        "@MetaMask/metamask-assets": 7,
+        "@MetaMask/metamask-assets": 8,
         "@MetaMask/social-ai": 17,
         "@MetaMask/swaps-engineers": 14,
+        "@MetaMask/core-platform": 5,
         "@MetaMask/accounts-engineers": 13,
         "@MetaMask/engagement": 1,
         "@MetaMask/rewards": 25,
         "@MetaMask/predict": 20,
         "@MetaMask/perps": 24,
         "@MetaMask/universal-kyc": 5,
-        "@MetaMask/confirmations": 13,
-        "@MetaMask/earn": 15,
+        "@MetaMask/confirmations": 15,
+        "@MetaMask/earn": 19,
         "@MetaMask/money-movement": 22,
-        "@MetaMask/card": 10
+        "@MetaMask/card": 11
       }
     },
     {
       "component": "Pressable",
-      "instances": 249,
-      "fileCount": 193,
+      "instances": 265,
+      "fileCount": 207,
       "sourceCategory": "mixed",
-      "canonicalSource": "react-native",
+      "canonicalSource": "primitives/Pressable",
       "importSources": [
         "react-native",
+        "../../primitives/Pressable",
         "(local or re-export)"
       ],
       "mmdsMatches": [],
@@ -5952,25 +5587,25 @@
         "@MetaMask/social-ai",
         "@unknown",
         "@MetaMask/perps",
-        "@MetaMask/rewards",
-        "@MetaMask/predict"
+        "@MetaMask/predict",
+        "@MetaMask/rewards"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 40,
-        "@MetaMask/web3auth": 1,
+        "@unknown": 42,
+        "@MetaMask/web3auth": 2,
         "@MetaMask/engagement": 4,
         "@MetaMask/mobile-core-ux": 6,
         "@MetaMask/social-ai": 50,
-        "@MetaMask/metamask-assets": 8,
-        "@MetaMask/rewards": 28,
+        "@MetaMask/metamask-assets": 9,
+        "@MetaMask/rewards": 29,
         "@MetaMask/accounts-engineers": 3,
         "@MetaMask/money-movement": 6,
-        "@MetaMask/predict": 28,
-        "@MetaMask/perps": 34,
-        "@MetaMask/earn": 18,
+        "@MetaMask/predict": 30,
+        "@MetaMask/perps": 37,
+        "@MetaMask/earn": 20,
         "@MetaMask/card": 2,
         "@MetaMask/swaps-engineers": 13,
-        "@MetaMask/confirmations": 8
+        "@MetaMask/confirmations": 12
       }
     },
     {
@@ -6024,8 +5659,8 @@
     },
     {
       "component": "ActivityIndicator",
-      "instances": 85,
-      "fileCount": 79,
+      "instances": 86,
+      "fileCount": 80,
       "sourceCategory": "platform-primitive",
       "canonicalSource": "react-native",
       "importSources": [
@@ -6040,11 +5675,11 @@
         "@MetaMask/perps"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/core-platform": 4,
         "@unknown": 18,
-        "@MetaMask/web3auth": 1,
+        "@MetaMask/web3auth": 2,
         "@MetaMask/mobile-core-ux": 6,
         "@MetaMask/mobile-platform": 1,
+        "@MetaMask/core-platform": 4,
         "@MetaMask/social-ai": 3,
         "@MetaMask/accounts-engineers": 3,
         "@MetaMask/rewards": 9,
@@ -6060,8 +5695,8 @@
     },
     {
       "component": "Modal",
-      "instances": 81,
-      "fileCount": 80,
+      "instances": 83,
+      "fileCount": 82,
       "sourceCategory": "platform-primitive",
       "canonicalSource": "react-native-modal",
       "importSources": [
@@ -6077,7 +5712,7 @@
         "@MetaMask/perps"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 16,
+        "@unknown": 18,
         "@MetaMask/product-safety": 1,
         "@MetaMask/mobile-core-ux": 2,
         "@MetaMask/web3auth": 1,
@@ -6086,18 +5721,17 @@
         "@MetaMask/metamask-assets": 3,
         "@MetaMask/predict": 8,
         "@MetaMask/engagement": 1,
-        "@MetaMask/confirmations": 20,
-        "@MetaMask/rewards": 2,
+        "@MetaMask/confirmations": 22,
+        "@MetaMask/rewards": 1,
         "@MetaMask/money-movement": 3,
         "@MetaMask/perps": 8,
-        "@MetaMask/earn": 1,
         "@MetaMask/card": 1,
         "@MetaMask/swaps-engineers": 1
       }
     },
     {
       "component": "ModalStack",
-      "instances": 80,
+      "instances": 83,
       "fileCount": 6,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "(local)",
@@ -6112,16 +5746,45 @@
         "@MetaMask/predict"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/swaps-engineers": 35,
-        "@MetaMask/earn": 21,
+        "@MetaMask/swaps-engineers": 37,
+        "@MetaMask/earn": 22,
         "@MetaMask/predict": 7,
         "@MetaMask/perps": 17
       }
     },
     {
+      "component": "ActivityDetailRow",
+      "instances": 78,
+      "fileCount": 16,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "Views/ActivityDetails/components/ActivityDetailsLayout",
+      "importSources": [
+        "../components/ActivityDetailsLayout",
+        "./ActivityDetailsLayout",
+        "../../components",
+        "../../components/ActivityDetailsLayout",
+        "../../../../Views/ActivityDetails/components",
+        "../../../../Views/ActivityDetails/components/ActivityDetailsLayout",
+        "../../../../../../Views/ActivityDetails/components"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/mobile-core-ux",
+        "@MetaMask/swaps-engineers",
+        "@MetaMask/perps",
+        "@MetaMask/predict"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/mobile-core-ux": 30,
+        "@MetaMask/perps": 16,
+        "@MetaMask/swaps-engineers": 17,
+        "@MetaMask/predict": 15
+      }
+    },
+    {
       "component": "Path",
-      "instances": 75,
-      "fileCount": 21,
+      "instances": 77,
+      "fileCount": 23,
       "sourceCategory": "platform-primitive",
       "canonicalSource": "react-native-svg",
       "importSources": [
@@ -6141,10 +5804,10 @@
         "@MetaMask/social-ai": 4,
         "@MetaMask/predict": 7,
         "@MetaMask/perps": 7,
-        "@MetaMask/card": 35,
+        "@MetaMask/card": 36,
         "@MetaMask/swaps-engineers": 1,
         "@MetaMask/money-movement": 15,
-        "@MetaMask/earn": 1
+        "@MetaMask/earn": 2
       }
     },
     {
@@ -6250,6 +5913,28 @@
       }
     },
     {
+      "component": "TransactionDetailsRow",
+      "instances": 31,
+      "fileCount": 12,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "Views/confirmations/components/activity/transaction-details-row/transaction-details-row",
+      "importSources": [
+        "../../../../Views/confirmations/components/activity/transaction-details-row/transaction-details-row",
+        "../transaction-details-row/transaction-details-row"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/earn",
+        "@MetaMask/confirmations",
+        "@MetaMask/card"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/earn": 12,
+        "@MetaMask/card": 7,
+        "@MetaMask/confirmations": 12
+      }
+    },
+    {
       "component": "Btn",
       "instances": 30,
       "fileCount": 1,
@@ -6312,39 +5997,9 @@
       }
     },
     {
-      "component": "RiveView",
-      "instances": 24,
-      "fileCount": 24,
-      "sourceCategory": "third-party",
-      "canonicalSource": "@rive-app/react-native",
-      "importSources": [
-        "@rive-app/react-native"
-      ],
-      "mmdsMatches": [],
-      "codeOwners": [
-        "@unknown",
-        "@MetaMask/earn",
-        "@MetaMask/social-ai",
-        "@MetaMask/card",
-        "@MetaMask/universal-kyc"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 8,
-        "@MetaMask/social-ai": 3,
-        "@MetaMask/universal-kyc": 1,
-        "@MetaMask/accounts-engineers": 1,
-        "@MetaMask/metamask-assets": 1,
-        "@MetaMask/rewards": 1,
-        "@MetaMask/money-movement": 1,
-        "@MetaMask/perps": 1,
-        "@MetaMask/earn": 4,
-        "@MetaMask/card": 3
-      }
-    },
-    {
       "component": "KeyboardAwareScrollView",
-      "instances": 23,
-      "fileCount": 22,
+      "instances": 24,
+      "fileCount": 23,
       "sourceCategory": "platform-primitive",
       "canonicalSource": "react-native-keyboard-aware-scroll-view",
       "importSources": [
@@ -6361,7 +6016,7 @@
       ],
       "codeOwnerBreakdown": {
         "@unknown": 7,
-        "@MetaMask/web3auth": 4,
+        "@MetaMask/web3auth": 5,
         "@MetaMask/mobile-core-ux": 2,
         "@MetaMask/metamask-assets": 1,
         "@MetaMask/rewards": 3,
@@ -6371,50 +6026,85 @@
       }
     },
     {
+      "component": "DottedUnderline",
+      "instances": 24,
+      "fileCount": 22,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "UI/DottedUnderline",
+      "importSources": [
+        "../../DottedUnderline",
+        "../../../../UI/DottedUnderline",
+        "../../../DottedUnderline",
+        "../../../../../UI/DottedUnderline",
+        "../../../../DottedUnderline",
+        "../../../../../DottedUnderline",
+        "../../../../../../UI/DottedUnderline"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/earn",
+        "@MetaMask/swaps-engineers",
+        "@MetaMask/confirmations",
+        "@MetaMask/social-ai",
+        "@MetaMask/metamask-assets"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/swaps-engineers": 5,
+        "@MetaMask/social-ai": 2,
+        "@MetaMask/mobile-core-ux": 1,
+        "@MetaMask/earn": 8,
+        "@MetaMask/confirmations": 4,
+        "@MetaMask/metamask-assets": 2,
+        "@MetaMask/predict": 2
+      }
+    },
+    {
+      "component": "RiveView",
+      "instances": 22,
+      "fileCount": 22,
+      "sourceCategory": "third-party",
+      "canonicalSource": "@rive-app/react-native",
+      "importSources": [
+        "@rive-app/react-native"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@unknown",
+        "@MetaMask/social-ai",
+        "@MetaMask/earn",
+        "@MetaMask/card",
+        "@MetaMask/universal-kyc"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 7,
+        "@MetaMask/social-ai": 3,
+        "@MetaMask/universal-kyc": 1,
+        "@MetaMask/accounts-engineers": 1,
+        "@MetaMask/metamask-assets": 1,
+        "@MetaMask/rewards": 1,
+        "@MetaMask/money-movement": 1,
+        "@MetaMask/perps": 1,
+        "@MetaMask/earn": 3,
+        "@MetaMask/card": 3
+      }
+    },
+    {
       "component": "PerpsProModalPortal",
-      "instances": 23,
-      "fileCount": 11,
+      "instances": 21,
+      "fileCount": 9,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "Views/PerpsProMarketView/components/PerpsProModalPortal",
       "importSources": [
         "../Views/PerpsProMarketView/components/PerpsProModalPortal",
         "../../Views/PerpsProMarketView/components/PerpsProModalPortal",
-        "./PerpsProModalPortal",
-        "../../PerpsProMarketView/components/PerpsProModalPortal"
+        "./PerpsProModalPortal"
       ],
       "mmdsMatches": [],
       "codeOwners": [
         "@MetaMask/perps"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/perps": 23
-      }
-    },
-    {
-      "component": "WebView",
-      "instances": 20,
-      "fileCount": 20,
-      "sourceCategory": "third-party",
-      "canonicalSource": "@metamask/react-native-webview",
-      "importSources": [
-        "@metamask/react-native-webview"
-      ],
-      "mmdsMatches": [],
-      "codeOwners": [
-        "@unknown",
-        "@MetaMask/money-movement",
-        "@MetaMask/card",
-        "@MetaMask/perps",
-        "@MetaMask/mobile-platform"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 7,
-        "@MetaMask/mobile-platform": 1,
-        "@MetaMask/money-movement": 4,
-        "@MetaMask/rewards": 1,
-        "@MetaMask/perps": 2,
-        "@MetaMask/social-ai": 1,
-        "@MetaMask/card": 4
+        "@MetaMask/perps": 21
       }
     },
     {
@@ -6447,34 +6137,48 @@
       }
     },
     {
-      "component": "DottedUnderline",
+      "component": "WebView",
       "instances": 18,
       "fileCount": 18,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "UI/DottedUnderline",
+      "sourceCategory": "third-party",
+      "canonicalSource": "@metamask/react-native-webview",
       "importSources": [
-        "../../DottedUnderline",
-        "../../../../UI/DottedUnderline",
-        "../../../DottedUnderline",
-        "../../../../DottedUnderline",
-        "../../../../../DottedUnderline",
-        "../../../../../../UI/DottedUnderline"
+        "@metamask/react-native-webview"
       ],
       "mmdsMatches": [],
       "codeOwners": [
-        "@MetaMask/earn",
-        "@MetaMask/swaps-engineers",
-        "@MetaMask/predict",
-        "@MetaMask/social-ai",
-        "@MetaMask/metamask-assets"
+        "@unknown",
+        "@MetaMask/money-movement",
+        "@MetaMask/card",
+        "@MetaMask/perps",
+        "@MetaMask/mobile-platform"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/swaps-engineers": 4,
-        "@MetaMask/social-ai": 2,
-        "@MetaMask/mobile-core-ux": 1,
-        "@MetaMask/earn": 6,
-        "@MetaMask/metamask-assets": 2,
-        "@MetaMask/predict": 3
+        "@unknown": 5,
+        "@MetaMask/mobile-platform": 1,
+        "@MetaMask/money-movement": 4,
+        "@MetaMask/rewards": 1,
+        "@MetaMask/perps": 2,
+        "@MetaMask/social-ai": 1,
+        "@MetaMask/card": 4
+      }
+    },
+    {
+      "component": "BankDetailRow",
+      "instances": 18,
+      "fileCount": 2,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/BankDetailRow/BankDetailRow",
+      "importSources": [
+        "../../components/BankDetailRow/BankDetailRow",
+        "../../components/BankDetailRow"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/money-movement"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/money-movement": 18
       }
     },
     {
@@ -6657,29 +6361,6 @@
       }
     },
     {
-      "component": "TouchableWithoutFeedback",
-      "instances": 13,
-      "fileCount": 11,
-      "sourceCategory": "platform-primitive",
-      "canonicalSource": "react-native",
-      "importSources": [
-        "react-native"
-      ],
-      "mmdsMatches": [],
-      "codeOwners": [
-        "@unknown",
-        "@MetaMask/money-movement",
-        "@MetaMask/metamask-assets",
-        "@MetaMask/confirmations"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 9,
-        "@MetaMask/metamask-assets": 1,
-        "@MetaMask/confirmations": 1,
-        "@MetaMask/money-movement": 2
-      }
-    },
-    {
       "component": "MaskedView",
       "instances": 13,
       "fileCount": 10,
@@ -6724,6 +6405,31 @@
       }
     },
     {
+      "component": "GestureDetector",
+      "instances": 12,
+      "fileCount": 12,
+      "sourceCategory": "platform-primitive",
+      "canonicalSource": "react-native-gesture-handler",
+      "importSources": [
+        "react-native-gesture-handler"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/social-ai",
+        "@unknown",
+        "@MetaMask/metamask-assets",
+        "@MetaMask/perps",
+        "@MetaMask/swaps-engineers"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 3,
+        "@MetaMask/metamask-assets": 3,
+        "@MetaMask/social-ai": 4,
+        "@MetaMask/perps": 1,
+        "@MetaMask/swaps-engineers": 1
+      }
+    },
+    {
       "component": "Name",
       "instances": 12,
       "fileCount": 9,
@@ -6751,26 +6457,6 @@
       }
     },
     {
-      "component": "ApprovalModal",
-      "instances": 11,
-      "fileCount": 11,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "Approvals/ApprovalModal",
-      "importSources": [
-        "../../Approvals/ApprovalModal",
-        "../ApprovalModal"
-      ],
-      "mmdsMatches": [],
-      "codeOwners": [
-        "@unknown",
-        "@MetaMask/core-platform"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/core-platform": 4,
-        "@unknown": 7
-      }
-    },
-    {
       "component": "SettingsDrawer",
       "instances": 11,
       "fileCount": 1,
@@ -6788,28 +6474,63 @@
       }
     },
     {
-      "component": "GestureDetector",
+      "component": "NftDetailsInformationRow",
       "instances": 11,
-      "fileCount": 11,
-      "sourceCategory": "platform-primitive",
-      "canonicalSource": "react-native-gesture-handler",
+      "fileCount": 1,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "NftDetailsInformationRow",
       "importSources": [
-        "react-native-gesture-handler"
+        "./NftDetailsInformationRow"
       ],
       "mmdsMatches": [],
       "codeOwners": [
-        "@MetaMask/social-ai",
-        "@unknown",
-        "@MetaMask/metamask-assets",
-        "@MetaMask/perps",
-        "@MetaMask/swaps-engineers"
+        "@MetaMask/metamask-assets"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 3,
-        "@MetaMask/metamask-assets": 2,
-        "@MetaMask/social-ai": 4,
-        "@MetaMask/perps": 1,
-        "@MetaMask/swaps-engineers": 1
+        "@MetaMask/metamask-assets": 11
+      }
+    },
+    {
+      "component": "TouchableWithoutFeedback",
+      "instances": 11,
+      "fileCount": 10,
+      "sourceCategory": "platform-primitive",
+      "canonicalSource": "react-native",
+      "importSources": [
+        "react-native"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@unknown",
+        "@MetaMask/money-movement",
+        "@MetaMask/metamask-assets",
+        "@MetaMask/confirmations"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 7,
+        "@MetaMask/metamask-assets": 1,
+        "@MetaMask/confirmations": 1,
+        "@MetaMask/money-movement": 2
+      }
+    },
+    {
+      "component": "ApprovalModal",
+      "instances": 11,
+      "fileCount": 11,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "Approvals/ApprovalModal",
+      "importSources": [
+        "../ApprovalModal",
+        "../../Approvals/ApprovalModal"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@unknown",
+        "@MetaMask/core-platform"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 7,
+        "@MetaMask/core-platform": 4
       }
     },
     {
@@ -6896,6 +6617,24 @@
       }
     },
     {
+      "component": "GasFeesDetailsRow",
+      "instances": 10,
+      "fileCount": 10,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/rows/transactions/gas-fee-details-row",
+      "importSources": [
+        "../../rows/transactions/gas-fee-details-row",
+        "../../../../components/rows/transactions/gas-fee-details-row"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/confirmations"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/confirmations": 10
+      }
+    },
+    {
       "component": "ClipPath",
       "instances": 9,
       "fileCount": 3,
@@ -6931,6 +6670,41 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/money-movement": 9
+      }
+    },
+    {
+      "component": "SharedOutcomeRow",
+      "instances": 9,
+      "fileCount": 3,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "shared/ui",
+      "importSources": [
+        "../shared/ui",
+        "../../shared/ui"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/predict"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/predict": 9
+      }
+    },
+    {
+      "component": "ConfirmOrderRow",
+      "instances": 9,
+      "fileCount": 1,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "(local)",
+      "importSources": [
+        "(local or re-export)"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/swaps-engineers"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/swaps-engineers": 9
       }
     },
     {
@@ -7003,45 +6777,30 @@
       }
     },
     {
-      "component": "DateTimePicker",
+      "component": "TooltipModal",
       "instances": 7,
-      "fileCount": 4,
-      "sourceCategory": "third-party",
-      "canonicalSource": "@react-native-community/datetimepicker",
+      "fileCount": 7,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "Views/confirmations/components/UI/Tooltip/Tooltip",
       "importSources": [
-        "@react-native-community/datetimepicker"
+        "../../Views/confirmations/components/UI/Tooltip/Tooltip",
+        "../../Views/confirmations/components/UI/Tooltip",
+        "../../../Views/confirmations/components/UI/Tooltip/Tooltip",
+        "../UI/Tooltip/Tooltip",
+        "../../UI/Tooltip/Tooltip",
+        "../Tooltip/Tooltip",
+        "(local or re-export)"
       ],
       "mmdsMatches": [],
       "codeOwners": [
-        "@MetaMask/core-platform",
-        "@MetaMask/money-movement",
-        "@MetaMask/card",
-        "@MetaMask/perps"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/core-platform": 2,
-        "@MetaMask/money-movement": 2,
-        "@MetaMask/card": 2,
-        "@MetaMask/perps": 1
-      }
-    },
-    {
-      "component": "FontAwesome",
-      "instances": 7,
-      "fileCount": 4,
-      "sourceCategory": "platform-primitive",
-      "canonicalSource": "react-native-vector-icons/FontAwesome",
-      "importSources": [
-        "react-native-vector-icons/FontAwesome"
-      ],
-      "mmdsMatches": [],
-      "codeOwners": [
+        "@MetaMask/confirmations",
         "@unknown",
-        "@MetaMask/metamask-assets"
+        "@MetaMask/earn"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 5,
-        "@MetaMask/metamask-assets": 2
+        "@unknown": 2,
+        "@MetaMask/earn": 1,
+        "@MetaMask/confirmations": 4
       }
     },
     {
@@ -7070,6 +6829,29 @@
       }
     },
     {
+      "component": "DateTimePicker",
+      "instances": 7,
+      "fileCount": 4,
+      "sourceCategory": "third-party",
+      "canonicalSource": "@react-native-community/datetimepicker",
+      "importSources": [
+        "@react-native-community/datetimepicker"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/core-platform",
+        "@MetaMask/money-movement",
+        "@MetaMask/card",
+        "@MetaMask/perps"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/core-platform": 2,
+        "@MetaMask/money-movement": 2,
+        "@MetaMask/card": 2,
+        "@MetaMask/perps": 1
+      }
+    },
+    {
       "component": "PredictMarket",
       "instances": 7,
       "fileCount": 7,
@@ -7078,8 +6860,8 @@
       "importSources": [
         "../../Predict/components/PredictMarket",
         "../components/PredictMarket",
-        "../../components/PredictMarket",
         "../PredictMarket",
+        "../../components/PredictMarket",
         "../../../../components/PredictMarket"
       ],
       "mmdsMatches": [],
@@ -7109,33 +6891,14 @@
       }
     },
     {
-      "component": "TeamLogo",
-      "instances": 7,
-      "fileCount": 5,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "events/shared/ui",
-      "importSources": [
-        "../shared/ui",
-        "../../../events/shared/ui",
-        "(local or re-export)"
-      ],
-      "mmdsMatches": [],
-      "codeOwners": [
-        "@MetaMask/predict"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/predict": 7
-      }
-    },
-    {
       "component": "PredictOffline",
       "instances": 7,
       "fileCount": 7,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "components/PredictOffline",
       "importSources": [
-        "../../components/PredictOffline",
-        "../PredictOffline"
+        "../PredictOffline",
+        "../../components/PredictOffline"
       ],
       "mmdsMatches": [],
       "codeOwners": [
@@ -7146,29 +6909,37 @@
       }
     },
     {
-      "component": "Tooltip",
-      "instances": 6,
-      "fileCount": 6,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "Views/confirmations/components/UI/Tooltip",
+      "component": "NativePressable",
+      "instances": 7,
+      "fileCount": 2,
+      "sourceCategory": "platform-primitive",
+      "canonicalSource": "react-native",
       "importSources": [
-        "../../Views/confirmations/components/UI/Tooltip",
-        "(local or re-export)",
-        "../UI/Tooltip",
-        "../Tooltip/Tooltip"
+        "react-native"
       ],
       "mmdsMatches": [],
       "codeOwners": [
-        "@MetaMask/confirmations",
-        "@MetaMask/core-platform",
-        "@MetaMask/metamask-assets",
-        "@MetaMask/social-ai"
+        "@MetaMask/predict"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/core-platform": 1,
-        "@MetaMask/metamask-assets": 1,
-        "@MetaMask/confirmations": 3,
-        "@MetaMask/social-ai": 1
+        "@MetaMask/predict": 7
+      }
+    },
+    {
+      "component": "OrderDataRow",
+      "instances": 7,
+      "fileCount": 1,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "OrderDataRow",
+      "importSources": [
+        "./OrderDataRow"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/predict"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/predict": 7
       }
     },
     {
@@ -7211,58 +6982,67 @@
       }
     },
     {
-      "component": "TooltipModal",
+      "component": "QuickBuyQuoteDetailRow",
+      "instances": 6,
+      "fileCount": 1,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/QuickBuyQuoteDetailRow",
+      "importSources": [
+        "./components/QuickBuyQuoteDetailRow"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/swaps-engineers"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/swaps-engineers": 6
+      }
+    },
+    {
+      "component": "Tooltip",
       "instances": 6,
       "fileCount": 6,
       "sourceCategory": "local-oneoff",
-      "canonicalSource": "Views/confirmations/components/UI/Tooltip/Tooltip",
+      "canonicalSource": "Views/confirmations/components/UI/Tooltip",
       "importSources": [
-        "../../Views/confirmations/components/UI/Tooltip/Tooltip",
         "../../Views/confirmations/components/UI/Tooltip",
-        "../../../Views/confirmations/components/UI/Tooltip/Tooltip",
-        "../UI/Tooltip/Tooltip",
-        "../Tooltip/Tooltip",
-        "(local or re-export)"
+        "(local or re-export)",
+        "../UI/Tooltip",
+        "../Tooltip/Tooltip"
       ],
       "mmdsMatches": [],
       "codeOwners": [
         "@MetaMask/confirmations",
-        "@unknown",
-        "@MetaMask/earn"
+        "@MetaMask/core-platform",
+        "@MetaMask/metamask-assets",
+        "@MetaMask/social-ai"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 2,
-        "@MetaMask/earn": 1,
-        "@MetaMask/confirmations": 3
+        "@MetaMask/core-platform": 1,
+        "@MetaMask/metamask-assets": 1,
+        "@MetaMask/confirmations": 3,
+        "@MetaMask/social-ai": 1
       }
     },
     {
-      "component": "EthereumAddress",
+      "component": "PerpsLeverage",
       "instances": 6,
       "fileCount": 5,
       "sourceCategory": "local-oneoff",
-      "canonicalSource": "UI/EthereumAddress",
+      "canonicalSource": "UI/Perps/components/PerpsLeverage/PerpsLeverage",
       "importSources": [
-        "../EthereumAddress",
-        "../../EthereumAddress",
-        "../../../UI/EthereumAddress",
-        "../../../../UI/EthereumAddress",
-        "../../../EthereumAddress"
+        "../../../UI/Perps/components/PerpsLeverage/PerpsLeverage",
+        "../PerpsLeverage/PerpsLeverage",
+        "../../../../../../UI/Perps/components/PerpsLeverage/PerpsLeverage"
       ],
       "mmdsMatches": [],
       "codeOwners": [
-        "@MetaMask/mobile-core-ux",
-        "@unknown",
-        "@MetaMask/accounts-engineers",
-        "@MetaMask/engagement",
-        "@MetaMask/money-movement"
+        "@MetaMask/perps",
+        "@MetaMask/social-ai"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 1,
-        "@MetaMask/mobile-core-ux": 2,
-        "@MetaMask/accounts-engineers": 1,
-        "@MetaMask/engagement": 1,
-        "@MetaMask/money-movement": 1
+        "@MetaMask/social-ai": 1,
+        "@MetaMask/perps": 5
       }
     },
     {
@@ -7312,6 +7092,40 @@
       }
     },
     {
+      "component": "ManageProfileNavRow",
+      "instances": 6,
+      "fileCount": 1,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/ManageProfileNavRow",
+      "importSources": [
+        "./components/ManageProfileNavRow"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/accounts-engineers"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/accounts-engineers": 6
+      }
+    },
+    {
+      "component": "SettingsToggleRow",
+      "instances": 6,
+      "fileCount": 2,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/SettingsToggleRow",
+      "importSources": [
+        "../components/SettingsToggleRow"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/mobile-core-ux"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/mobile-core-ux": 6
+      }
+    },
+    {
       "component": "PerpsLoader",
       "instances": 6,
       "fileCount": 4,
@@ -7347,6 +7161,23 @@
       }
     },
     {
+      "component": "CampaignLeaderboardEntryRow",
+      "instances": 6,
+      "fileCount": 3,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "CampaignLeaderboard",
+      "importSources": [
+        "./CampaignLeaderboard"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/rewards"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/rewards": 6
+      }
+    },
+    {
       "component": "PredictKeypad",
       "instances": 6,
       "fileCount": 5,
@@ -7372,8 +7203,8 @@
       "sourceCategory": "local-oneoff",
       "canonicalSource": "components/PerpsAmountDisplay",
       "importSources": [
-        "../../components/PerpsAmountDisplay",
-        "../PerpsAmountDisplay"
+        "../PerpsAmountDisplay",
+        "../../components/PerpsAmountDisplay"
       ],
       "mmdsMatches": [],
       "codeOwners": [
@@ -7381,6 +7212,46 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/perps": 6
+      }
+    },
+    {
+      "component": "ActivityRowView",
+      "instances": 6,
+      "fileCount": 6,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "Money/components/MoneyActivityItem/ActivityRowView",
+      "importSources": [
+        "../MoneyActivityItem/ActivityRowView",
+        "./ActivityRowView",
+        "../../../Money/components/MoneyActivityItem/ActivityRowView"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/earn",
+        "@MetaMask/card"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/earn": 5,
+        "@MetaMask/card": 1
+      }
+    },
+    {
+      "component": "CheckBulletRow",
+      "instances": 6,
+      "fileCount": 2,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "(local)",
+      "importSources": [
+        "(local or re-export)"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/confirmations",
+        "@MetaMask/earn"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/earn": 2,
+        "@MetaMask/confirmations": 4
       }
     },
     {
@@ -7398,48 +7269,6 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/confirmations": 6
-      }
-    },
-    {
-      "component": "TemplateRenderer",
-      "instances": 5,
-      "fileCount": 3,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "UI/TemplateRenderer",
-      "importSources": [
-        "../../UI/TemplateRenderer",
-        "(local or re-export)",
-        "../../../../../../UI/TemplateRenderer"
-      ],
-      "mmdsMatches": [],
-      "codeOwners": [
-        "@MetaMask/confirmations",
-        "@MetaMask/core-platform"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/core-platform": 1,
-        "@MetaMask/confirmations": 4
-      }
-    },
-    {
-      "component": "Component",
-      "instances": 5,
-      "fileCount": 5,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "(local)",
-      "importSources": [
-        "(local or re-export)"
-      ],
-      "mmdsMatches": [],
-      "codeOwners": [
-        "@MetaMask/money-movement",
-        "@MetaMask/core-platform",
-        "@MetaMask/card"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/core-platform": 1,
-        "@MetaMask/money-movement": 3,
-        "@MetaMask/card": 1
       }
     },
     {
@@ -7488,26 +7317,24 @@
       }
     },
     {
-      "component": "Reanimated",
+      "component": "TemplateRenderer",
       "instances": 5,
-      "fileCount": 5,
-      "sourceCategory": "platform-primitive",
-      "canonicalSource": "react-native-reanimated",
+      "fileCount": 3,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "UI/TemplateRenderer",
       "importSources": [
-        "react-native-reanimated"
+        "(local or re-export)",
+        "../../UI/TemplateRenderer",
+        "../../../../../../UI/TemplateRenderer"
       ],
       "mmdsMatches": [],
       "codeOwners": [
-        "@unknown",
-        "@MetaMask/rewards",
-        "@MetaMask/predict",
-        "@MetaMask/perps"
+        "@MetaMask/confirmations",
+        "@MetaMask/core-platform"
       ],
       "codeOwnerBreakdown": {
-        "@unknown": 2,
-        "@MetaMask/rewards": 1,
-        "@MetaMask/predict": 1,
-        "@MetaMask/perps": 1
+        "@MetaMask/confirmations": 4,
+        "@MetaMask/core-platform": 1
       }
     },
     {
@@ -7518,8 +7345,8 @@
       "canonicalSource": "Bridge/components/SwapsBanners",
       "importSources": [
         "../Bridge/components/SwapsBanners",
-        "../SwapsBanners",
-        "../../../components/SwapsBanners"
+        "../../../components/SwapsBanners",
+        "../SwapsBanners"
       ],
       "mmdsMatches": [],
       "codeOwners": [
@@ -7550,6 +7377,27 @@
       }
     },
     {
+      "component": "Component",
+      "instances": 5,
+      "fileCount": 5,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "(local)",
+      "importSources": [
+        "(local or re-export)"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/money-movement",
+        "@MetaMask/core-platform",
+        "@MetaMask/card"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/core-platform": 1,
+        "@MetaMask/money-movement": 3,
+        "@MetaMask/card": 1
+      }
+    },
+    {
       "component": "TrendingQuickBuy",
       "instances": 5,
       "fileCount": 5,
@@ -7569,27 +7417,6 @@
       "codeOwnerBreakdown": {
         "@MetaMask/mobile-core-ux": 2,
         "@unknown": 3
-      }
-    },
-    {
-      "component": "PerpsLeverage",
-      "instances": 5,
-      "fileCount": 5,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "UI/Perps/components/PerpsLeverage/PerpsLeverage",
-      "importSources": [
-        "../../../UI/Perps/components/PerpsLeverage/PerpsLeverage",
-        "../PerpsLeverage/PerpsLeverage",
-        "../../../../../../UI/Perps/components/PerpsLeverage/PerpsLeverage"
-      ],
-      "mmdsMatches": [],
-      "codeOwners": [
-        "@MetaMask/perps",
-        "@MetaMask/social-ai"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/social-ai": 1,
-        "@MetaMask/perps": 4
       }
     },
     {
@@ -7633,6 +7460,32 @@
       }
     },
     {
+      "component": "EthereumAddress",
+      "instances": 5,
+      "fileCount": 4,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "UI/EthereumAddress",
+      "importSources": [
+        "../../EthereumAddress",
+        "../../../UI/EthereumAddress",
+        "../../../../UI/EthereumAddress",
+        "../../../EthereumAddress"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/mobile-core-ux",
+        "@MetaMask/accounts-engineers",
+        "@MetaMask/engagement",
+        "@MetaMask/money-movement"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/mobile-core-ux": 2,
+        "@MetaMask/accounts-engineers": 1,
+        "@MetaMask/engagement": 1,
+        "@MetaMask/money-movement": 1
+      }
+    },
+    {
       "component": "CampaignHowItWorks",
       "instances": 5,
       "fileCount": 5,
@@ -7667,6 +7520,26 @@
       }
     },
     {
+      "component": "WatchlistErrorRow",
+      "instances": 5,
+      "fileCount": 3,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "UI/Watchlist/WatchlistErrorRow",
+      "importSources": [
+        "../../../../UI/Watchlist/WatchlistErrorRow",
+        "../../../../Watchlist/WatchlistErrorRow"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/metamask-assets",
+        "@unknown"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 1,
+        "@MetaMask/metamask-assets": 4
+      }
+    },
+    {
       "component": "ActivityDetailsPerpsHero",
       "instances": 5,
       "fileCount": 1,
@@ -7681,6 +7554,23 @@
       ],
       "codeOwnerBreakdown": {
         "@MetaMask/perps": 5
+      }
+    },
+    {
+      "component": "VipTierDetailRow",
+      "instances": 5,
+      "fileCount": 1,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "(local)",
+      "importSources": [
+        "(local or re-export)"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/rewards"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/rewards": 5
       }
     },
     {
@@ -7741,6 +7631,24 @@
       }
     },
     {
+      "component": "PerpsProviderLogos",
+      "instances": 5,
+      "fileCount": 5,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/PerpsProviderLogos",
+      "importSources": [
+        "../PerpsProviderLogos",
+        "../../../../components/PerpsProviderLogos"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/perps"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/perps": 5
+      }
+    },
+    {
       "component": "RewardsAnimations",
       "instances": 5,
       "fileCount": 5,
@@ -7780,20 +7688,21 @@
       }
     },
     {
-      "component": "KycIdentityLayout",
+      "component": "AdvancedDetailsRow",
       "instances": 5,
-      "fileCount": 1,
+      "fileCount": 5,
       "sourceCategory": "local-oneoff",
-      "canonicalSource": "(local)",
+      "canonicalSource": "rows/transactions/advanced-details-row/advanced-details-row",
       "importSources": [
-        "(local or re-export)"
+        "../../rows/transactions/advanced-details-row",
+        "../../rows/transactions/advanced-details-row/advanced-details-row"
       ],
       "mmdsMatches": [],
       "codeOwners": [
-        "@MetaMask/card"
+        "@MetaMask/confirmations"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/card": 5
+        "@MetaMask/confirmations": 5
       }
     },
     {
