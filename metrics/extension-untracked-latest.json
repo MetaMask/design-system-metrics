@@ -1,6 +1,6 @@
 {
   "project": "extension",
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "teams": [
     "@MetaMask/accounts-engineers",
     "@MetaMask/confirmations",
@@ -16,14 +16,14 @@
     "@MetaMask/web3auth"
   ],
   "summary": {
-    "filesScanned": 1673,
-    "totalJSXUsages": 10648,
-    "trackedDeprecated": 2210,
-    "trackedMMDS": 5055,
-    "untrackedTotal": 3383,
+    "filesScanned": 1682,
+    "totalJSXUsages": 10772,
+    "trackedDeprecated": 2207,
+    "trackedMMDS": 5168,
+    "untrackedTotal": 3397,
     "uniqueUntrackedComponents": 115,
     "replaceableNow": 60,
-    "replaceableInstances": 772,
+    "replaceableInstances": 771,
     "futureDSCandidates": 55,
     "codeOwnerBreakdown": {
       "@MetaMask/perps": {
@@ -143,39 +143,6 @@
       }
     },
     {
-      "component": "Box",
-      "instances": 43,
-      "fileCount": 15,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "components/ui/box/box",
-      "importSources": [
-        "../../../components/ui/box",
-        "../box",
-        "../../ui/box",
-        "../../ui/box/box",
-        "../../../../components/ui/box/box",
-        "../../../../../components/ui/box"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "Box",
-          "confidence": "exact"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/swaps-engineers",
-        "@unknown",
-        "@MetaMask/core-extension-ux",
-        "@MetaMask/confirmations"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/swaps-engineers": 19,
-        "@unknown": 18,
-        "@MetaMask/core-extension-ux": 5,
-        "@MetaMask/confirmations": 1
-      }
-    },
-    {
       "component": "Page",
       "instances": 42,
       "fileCount": 40,
@@ -214,6 +181,39 @@
         "@MetaMask/confirmations": 1,
         "@MetaMask/core-extension-ux": 4,
         "@MetaMask/metamask-assets": 2
+      }
+    },
+    {
+      "component": "Box",
+      "instances": 42,
+      "fileCount": 14,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/ui/box/box",
+      "importSources": [
+        "../../../components/ui/box",
+        "../box",
+        "../../ui/box",
+        "../../ui/box/box",
+        "../../../../components/ui/box/box",
+        "../../../../../components/ui/box"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "Box",
+          "confidence": "exact"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/swaps-engineers",
+        "@unknown",
+        "@MetaMask/core-extension-ux",
+        "@MetaMask/confirmations"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/swaps-engineers": 19,
+        "@unknown": 17,
+        "@MetaMask/core-extension-ux": 5,
+        "@MetaMask/confirmations": 1
       }
     },
     {
@@ -2102,8 +2102,8 @@
         "../layout",
         "../tooltip",
         "../tooltip/tooltip",
-        "../../ui/tooltip/tooltip",
         "../../ui/tooltip",
+        "../../ui/tooltip/tooltip",
         "../../../../components/ui/tooltip",
         "../../../ui/tooltip",
         "../../../ui/tooltip/tooltip",
@@ -2293,8 +2293,8 @@
       "importSources": [
         "../../components/ui/icon/preloader/preloader-icon.component",
         "../../../components/ui/icon/preloader/preloader-icon.component",
-        "../../ui/icon/preloader",
         "../icon/preloader/preloader-icon.component",
+        "../../ui/icon/preloader",
         "../../ui/icon/preloader/preloader-icon.component",
         "../../../ui/icon/preloader/preloader-icon.component",
         "../../../../../components/ui/icon/preloader",
@@ -2311,8 +2311,8 @@
       "codeOwnerBreakdown": {
         "@MetaMask/engagement": 1,
         "@MetaMask/core-extension-ux": 3,
-        "@MetaMask/accounts-engineers": 3,
         "@unknown": 1,
+        "@MetaMask/accounts-engineers": 3,
         "@MetaMask/core-platform": 1,
         "@MetaMask/confirmations": 4
       }
@@ -2451,6 +2451,31 @@
       ],
       "codeOwnerBreakdown": {
         "@unknown": 11
+      }
+    },
+    {
+      "component": "Spinner",
+      "instances": 11,
+      "fileCount": 11,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/ui/spinner",
+      "importSources": [
+        "../../components/ui/spinner",
+        "../../../components/ui/spinner",
+        "../spinner",
+        "../../ui/spinner",
+        "../../../ui/spinner"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@unknown",
+        "@MetaMask/money-movement",
+        "@MetaMask/accounts-engineers"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/accounts-engineers": 1,
+        "@MetaMask/money-movement": 2,
+        "@unknown": 8
       }
     },
     {
@@ -2599,31 +2624,6 @@
       ],
       "codeOwnerBreakdown": {
         "@unknown": 9
-      }
-    },
-    {
-      "component": "Spinner",
-      "instances": 9,
-      "fileCount": 9,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "components/ui/spinner",
-      "importSources": [
-        "../../components/ui/spinner",
-        "../../../components/ui/spinner",
-        "../spinner",
-        "../../ui/spinner",
-        "../../../ui/spinner"
-      ],
-      "mmdsMatches": [],
-      "codeOwners": [
-        "@unknown",
-        "@MetaMask/money-movement",
-        "@MetaMask/accounts-engineers"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/accounts-engineers": 1,
-        "@MetaMask/money-movement": 2,
-        "@unknown": 6
       }
     },
     {
