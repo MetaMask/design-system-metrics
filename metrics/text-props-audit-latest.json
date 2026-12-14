@@ -1,29 +1,19 @@
 {
   "component": "Text",
-  "generatedAt": "2026-12-07T08:20:10.664Z",
+  "generatedAt": "2026-12-14T08:16:54.219Z",
   "projects": {
     "extension": {
-      "filesScanned": 3738,
+      "filesScanned": 3325,
       "targetComponent": "Text",
       "mmds": {
-        "totalInstances": 13,
-        "filesCount": 5,
+        "totalInstances": 12,
+        "filesCount": 4,
         "props": {
           "variant": {
-            "count": 11,
+            "count": 10,
             "values": {
               "{TextVariant.BodySm}": 6,
-              "{TextVariant.BodyMd}": 4,
-              "{TextVariant.bodySm}": 1
-            }
-          },
-          "className": {
-            "count": 5,
-            "values": {
-              "\"w-3/4\"": 2,
-              "\"multichain-account-list-item__account-name__button p-0 bg-transparent w-full text-left\"": 1,
-              "\"mt-2\"": 1,
-              "\"pr-2\"": 1
+              "{TextVariant.BodyMd}": 4
             }
           },
           "color": {
@@ -38,6 +28,14 @@
             "values": {
               "{FontWeight.Medium}": 2,
               "{FontWeight.Bold}": 2
+            }
+          },
+          "className": {
+            "count": 4,
+            "values": {
+              "\"w-3/4\"": 2,
+              "\"multichain-account-list-item__account-name__button p-0 bg-transparent w-full text-left\"": 1,
+              "\"mt-2\"": 1
             }
           },
           "asChild": {
@@ -61,76 +59,76 @@
         }
       },
       "deprecated": {
-        "totalInstances": 383,
-        "filesCount": 75,
+        "totalInstances": 347,
+        "filesCount": 65,
         "props": {
           "variant": {
-            "count": 324,
+            "count": 294,
             "values": {
-              "{TextVariant.bodySm}": 171,
-              "{TextVariant.bodyMd}": 59,
+              "{TextVariant.bodySm}": 162,
+              "{TextVariant.bodyMd}": 48,
               "{TextVariant.inherit}": 25,
               "{TextVariant.bodyLgMedium}": 18,
-              "{TextVariant.bodyMdMedium}": 15,
-              "{TextVariant.headingSm}": 10,
+              "{TextVariant.bodyMdMedium}": 14,
               "{TextVariant.headingMd}": 10,
-              "{TextVariant.headingLg}": 5,
-              "{TextVariant.bodySmBold}": 5,
-              "{TextVariant.bodyXs}": 3,
+              "{TextVariant.headingSm}": 7,
+              "{TextVariant.headingLg}": 3,
               "{TextVariant.bodyMdBold}": 2,
+              "{TextVariant.bodySmBold}": 2,
+              "{TextVariant.bodyXs}": 2,
               "{TextVariant.bodySmMedium}": 1
             }
           },
           "marginBottom": {
-            "count": 150,
+            "count": 146,
             "values": {
               "0": 3,
-              "1": 3,
+              "1": 2,
               "2": 15,
               "3": 2,
-              "4": 126,
+              "4": 123,
               "{MARGIN_MAP[gapSize]}": 1
             }
           },
-          "as": {
-            "count": 103,
+          "color": {
+            "count": 79,
             "values": {
-              "\"h6\"": 46,
-              "\"span\"": 27,
+              "{TextColor.textAlternative}": 33,
+              "{TextColor.inherit}": 20,
+              "{TextColor.textDefault}": 9,
+              "{TextColor.errorDefault}": 3,
+              "{Color.textAlternative}": 3,
+              "{TextColor.infoInverse}": 3,
+              "{Color.textMuted}": 2,
+              "{TextColor.successDefault}": 1,
+              "{isVisible && sensitive ? Color.errorAlternative : TextColor.textAlternative}": 1,
+              "{TextColor.infoDefault}": 1,
+              "{TextColor.primaryDefault}": 1,
+              "{Color.textDefault}": 1,
+              "{TextColor.warningDefault}": 1
+            }
+          },
+          "as": {
+            "count": 75,
+            "values": {
+              "\"span\"": 25,
+              "\"h6\"": 23,
               "\"li\"": 17,
-              "\"h4\"": 5,
+              "\"h4\"": 3,
               "\"h2\"": 2,
-              "\"p\"": 2,
               "\"div\"": 1,
+              "\"p\"": 1,
               "{asText ? 'p' : 'span'}": 1,
               "\"dt\"": 1,
               "\"dd\"": 1
             }
           },
-          "color": {
-            "count": 96,
-            "values": {
-              "{TextColor.textAlternative}": 43,
-              "{TextColor.inherit}": 20,
-              "{TextColor.textDefault}": 11,
-              "{Color.textAlternative}": 5,
-              "{TextColor.errorDefault}": 4,
-              "{Color.textMuted}": 3,
-              "{TextColor.infoInverse}": 3,
-              "{Color.textDefault}": 2,
-              "{TextColor.successDefault}": 1,
-              "{isVisible && sensitive ? Color.errorAlternative : TextColor.textAlternative}": 1,
-              "{TextColor.infoDefault}": 1,
-              "{TextColor.primaryDefault}": 1,
-              "{TextColor.warningDefault}": 1
-            }
-          },
           "fontWeight": {
-            "count": 67,
+            "count": 62,
             "values": {
               "{FontWeight.Medium}": 47,
-              "{FontWeight.Bold}": 15,
-              "{FontWeight.Normal}": 4,
+              "{FontWeight.Bold}": 12,
+              "{FontWeight.Normal}": 2,
               "\"bold\"": 1
             }
           },
@@ -165,7 +163,7 @@
             }
           },
           "className": {
-            "count": 37,
+            "count": 36,
             "values": {
               "\"edit-gas-tooltip__container__label\"": 3,
               "\"edit-gas-tooltip__container__value\"": 3,
@@ -192,35 +190,20 @@
               "\"form-field__password-strength\"": 1,
               "\"form-field__password-strength-text\"": 1,
               "{classnames('flex-1', { 'popover-header__title-wrap': wrapTitle, })}": 1,
+              "{className}": 1,
               "{classNames('gas-timing', 'gas-timing--negative')}": 1,
-              "\"transaction-detail-item__row-subText\"": 1,
               "\"snap-install__content__permission-description\"": 1,
-              "\"snap-update__content__permission-description\"": 1,
-              "\"smart-transaction-status__remaining-time\"": 1
+              "\"snap-update__content__permission-description\"": 1
             }
           },
           "textAlign": {
-            "count": 30,
+            "count": 28,
             "values": {
               "{TextAlign.Center}": 21,
               "\"center\"": 3,
-              "{TextAlign.End}": 2,
               "{TextAlign.Left}": 2,
-              "{centerTitle ? TextAlign.Center : TextAlign.Start}": 1,
-              "{TextAlign.Right}": 1
-            }
-          },
-          "marginTop": {
-            "count": 17,
-            "values": {
-              "0": 3,
-              "1": 1,
-              "2": 4,
-              "3": 1,
-              "4": 5,
-              "6": 1,
-              "8": 1,
-              "{blockExplorerUrl && 1}": 1
+              "{TextAlign.End}": 1,
+              "{centerTitle ? TextAlign.Center : TextAlign.Start}": 1
             }
           },
           "ellipsis": {
@@ -229,61 +212,31 @@
               "true (shorthand)": 14
             }
           },
-          "paddingBottom": {
+          "marginTop": {
             "count": 13,
             "values": {
-              "1": 1,
+              "0": 3,
+              "2": 4,
+              "3": 1,
+              "4": 4,
+              "6": 1
+            }
+          },
+          "paddingBottom": {
+            "count": 12,
+            "values": {
               "2": 7,
               "3": 1,
               "4": 4
             }
           },
-          "marginLeft": {
-            "count": 11,
-            "values": {
-              "1": 7,
-              "2": 4
-            }
-          },
-          "data-testid": {
-            "count": 10,
-            "values": {
-              "\"signature-request-network-display\"": 1,
-              "\"snap-ui-markdown-text\"": 1,
-              "\"app-header-account-name\"": 1,
-              "\"multichain-product-tour-menu-popover-step-counter\"": 1,
-              "\"network-switch-from-network\"": 1,
-              "\"network-switch-to-network\"": 1,
-              "\"loading-swaps-quotes-quote-counter\"": 1,
-              "\"loading-swaps-quotes-quote-name-check\"": 1,
-              "\"swap-smart-transaction-status-header\"": 1,
-              "\"swap-smart-transaction-status-description\"": 1
-            }
-          },
           "style": {
-            "count": 10,
+            "count": 9,
             "values": {
               "{{ lineBreak: 'anywhere' }}": 4,
               "{{ whiteSpace: 'nowrap', }}": 2,
               "{{ overflow: 'hidden' }}": 2,
-              "{accountNameStyling}": 1,
-              "{{ flex: '1 0 auto' }}": 1
-            }
-          },
-          "display": {
-            "count": 9,
-            "values": {
-              "{Display.Flex}": 6,
-              "{Display.InlineBlock}": 2,
-              "\"block\"": 1
-            }
-          },
-          "marginRight": {
-            "count": 8,
-            "values": {
-              "1": 3,
-              "2": 2,
-              "4": 3
+              "{accountNameStyling}": 1
             }
           },
           "[spread]": {
@@ -298,14 +251,12 @@
               "{warningProps}": 1
             }
           },
-          "width": {
+          "marginRight": {
             "count": 7,
             "values": {
-              "{BlockSize.Full}": 3,
-              "{BlockSize.FiveSixths}": 1,
-              "{BlockSize.Max}": 1,
-              "{BLOCK_SIZES.FULL}": 1,
-              "{hasDetailTextInSeparateRow ? BlockSize.Full : null}": 1
+              "1": 3,
+              "2": 1,
+              "4": 3
             }
           },
           "paddingTop": {
@@ -317,6 +268,32 @@
               "6": 2
             }
           },
+          "data-testid": {
+            "count": 6,
+            "values": {
+              "\"signature-request-network-display\"": 1,
+              "\"snap-ui-markdown-text\"": 1,
+              "\"app-header-account-name\"": 1,
+              "\"multichain-product-tour-menu-popover-step-counter\"": 1,
+              "\"network-switch-from-network\"": 1,
+              "\"network-switch-to-network\"": 1
+            }
+          },
+          "display": {
+            "count": 6,
+            "values": {
+              "{Display.Flex}": 3,
+              "{Display.InlineBlock}": 2,
+              "\"block\"": 1
+            }
+          },
+          "marginLeft": {
+            "count": 5,
+            "values": {
+              "1": 2,
+              "2": 3
+            }
+          },
           "overflowWrap": {
             "count": 5,
             "values": {
@@ -324,17 +301,20 @@
               "{OverflowWrap.BreakWord}": 1
             }
           },
+          "width": {
+            "count": 4,
+            "values": {
+              "{BlockSize.FiveSixths}": 1,
+              "{BlockSize.Max}": 1,
+              "{BlockSize.Full}": 1,
+              "{BLOCK_SIZES.FULL}": 1
+            }
+          },
           "padding": {
             "count": 4,
             "values": {
               "{[1, 1, 2, 2]}": 3,
               "{[0, 4]}": 1
-            }
-          },
-          "justifyContent": {
-            "count": 4,
-            "values": {
-              "{JustifyContent.center}": 4
             }
           },
           "align": {
@@ -366,10 +346,10 @@
               "{TextVariant.bodyMd}": 3
             }
           },
-          "flexWrap": {
+          "justifyContent": {
             "count": 2,
             "values": {
-              "{FlexWrap.NoWrap}": 2
+              "{JustifyContent.center}": 2
             }
           },
           "paddingLeft": {
@@ -402,89 +382,89 @@
               "2": 1
             }
           },
-          "textTransform": {
+          "flexWrap": {
             "count": 1,
             "values": {
-              "{TextTransform.Capitalize}": 1
+              "{FlexWrap.NoWrap}": 1
             }
           }
         }
       },
       "overall": {
-        "totalInstances": 396,
-        "filesCount": 80,
+        "totalInstances": 359,
+        "filesCount": 69,
         "props": {
           "variant": {
-            "count": 335,
+            "count": 304,
             "values": {
-              "{TextVariant.bodySm}": 172,
-              "{TextVariant.bodyMd}": 59,
+              "{TextVariant.bodySm}": 162,
+              "{TextVariant.bodyMd}": 48,
               "{TextVariant.inherit}": 25,
               "{TextVariant.bodyLgMedium}": 18,
-              "{TextVariant.bodyMdMedium}": 15,
-              "{TextVariant.headingSm}": 10,
+              "{TextVariant.bodyMdMedium}": 14,
               "{TextVariant.headingMd}": 10,
+              "{TextVariant.headingSm}": 7,
               "{TextVariant.BodySm}": 6,
-              "{TextVariant.headingLg}": 5,
-              "{TextVariant.bodySmBold}": 5,
               "{TextVariant.BodyMd}": 4,
-              "{TextVariant.bodyXs}": 3,
+              "{TextVariant.headingLg}": 3,
               "{TextVariant.bodyMdBold}": 2,
+              "{TextVariant.bodySmBold}": 2,
+              "{TextVariant.bodyXs}": 2,
               "{TextVariant.bodySmMedium}": 1
             }
           },
           "marginBottom": {
-            "count": 150,
+            "count": 146,
             "values": {
               "0": 3,
-              "1": 3,
+              "1": 2,
               "2": 15,
               "3": 2,
-              "4": 126,
+              "4": 123,
               "{MARGIN_MAP[gapSize]}": 1
             }
           },
-          "as": {
-            "count": 103,
+          "color": {
+            "count": 84,
             "values": {
-              "\"h6\"": 46,
-              "\"span\"": 27,
+              "{TextColor.textAlternative}": 33,
+              "{TextColor.inherit}": 20,
+              "{TextColor.textDefault}": 9,
+              "{TextColor.TextAlternative}": 4,
+              "{TextColor.errorDefault}": 3,
+              "{Color.textAlternative}": 3,
+              "{TextColor.infoInverse}": 3,
+              "{Color.textMuted}": 2,
+              "{TextColor.successDefault}": 1,
+              "{isVisible && sensitive ? Color.errorAlternative : TextColor.textAlternative}": 1,
+              "{TextColor.infoDefault}": 1,
+              "{TextColor.primaryDefault}": 1,
+              "{Color.textDefault}": 1,
+              "{isSelected ? TextColor.TextDefault : TextColor.TextAlternative}": 1,
+              "{TextColor.warningDefault}": 1
+            }
+          },
+          "as": {
+            "count": 75,
+            "values": {
+              "\"span\"": 25,
+              "\"h6\"": 23,
               "\"li\"": 17,
-              "\"h4\"": 5,
+              "\"h4\"": 3,
               "\"h2\"": 2,
-              "\"p\"": 2,
               "\"div\"": 1,
+              "\"p\"": 1,
               "{asText ? 'p' : 'span'}": 1,
               "\"dt\"": 1,
               "\"dd\"": 1
             }
           },
-          "color": {
-            "count": 101,
-            "values": {
-              "{TextColor.textAlternative}": 43,
-              "{TextColor.inherit}": 20,
-              "{TextColor.textDefault}": 11,
-              "{Color.textAlternative}": 5,
-              "{TextColor.errorDefault}": 4,
-              "{TextColor.TextAlternative}": 4,
-              "{Color.textMuted}": 3,
-              "{TextColor.infoInverse}": 3,
-              "{Color.textDefault}": 2,
-              "{TextColor.successDefault}": 1,
-              "{isVisible && sensitive ? Color.errorAlternative : TextColor.textAlternative}": 1,
-              "{TextColor.infoDefault}": 1,
-              "{TextColor.primaryDefault}": 1,
-              "{isSelected ? TextColor.TextDefault : TextColor.TextAlternative}": 1,
-              "{TextColor.warningDefault}": 1
-            }
-          },
           "fontWeight": {
-            "count": 71,
+            "count": 66,
             "values": {
               "{FontWeight.Medium}": 49,
-              "{FontWeight.Bold}": 17,
-              "{FontWeight.Normal}": 4,
+              "{FontWeight.Bold}": 14,
+              "{FontWeight.Normal}": 2,
               "\"bold\"": 1
             }
           },
@@ -519,7 +499,7 @@
             }
           },
           "className": {
-            "count": 42,
+            "count": 40,
             "values": {
               "\"edit-gas-tooltip__container__label\"": 3,
               "\"edit-gas-tooltip__container__value\"": 3,
@@ -549,36 +529,20 @@
               "\"form-field__password-strength\"": 1,
               "\"form-field__password-strength-text\"": 1,
               "{classnames('flex-1', { 'popover-header__title-wrap': wrapTitle, })}": 1,
+              "{className}": 1,
               "{classNames('gas-timing', 'gas-timing--negative')}": 1,
-              "\"transaction-detail-item__row-subText\"": 1,
               "\"snap-install__content__permission-description\"": 1,
-              "\"snap-update__content__permission-description\"": 1,
-              "\"smart-transaction-status__remaining-time\"": 1,
-              "\"pr-2\"": 1
+              "\"snap-update__content__permission-description\"": 1
             }
           },
           "textAlign": {
-            "count": 30,
+            "count": 28,
             "values": {
               "{TextAlign.Center}": 21,
               "\"center\"": 3,
-              "{TextAlign.End}": 2,
               "{TextAlign.Left}": 2,
-              "{centerTitle ? TextAlign.Center : TextAlign.Start}": 1,
-              "{TextAlign.Right}": 1
-            }
-          },
-          "marginTop": {
-            "count": 17,
-            "values": {
-              "0": 3,
-              "1": 1,
-              "2": 4,
-              "3": 1,
-              "4": 5,
-              "6": 1,
-              "8": 1,
-              "{blockExplorerUrl && 1}": 1
+              "{TextAlign.End}": 1,
+              "{centerTitle ? TextAlign.Center : TextAlign.Start}": 1
             }
           },
           "ellipsis": {
@@ -587,62 +551,31 @@
               "true (shorthand)": 15
             }
           },
-          "paddingBottom": {
+          "marginTop": {
             "count": 13,
             "values": {
-              "1": 1,
+              "0": 3,
+              "2": 4,
+              "3": 1,
+              "4": 4,
+              "6": 1
+            }
+          },
+          "paddingBottom": {
+            "count": 12,
+            "values": {
               "2": 7,
               "3": 1,
               "4": 4
             }
           },
-          "data-testid": {
-            "count": 11,
-            "values": {
-              "\"signature-request-network-display\"": 1,
-              "\"snap-ui-markdown-text\"": 1,
-              "\"account-list-address\"": 1,
-              "\"app-header-account-name\"": 1,
-              "\"multichain-product-tour-menu-popover-step-counter\"": 1,
-              "\"network-switch-from-network\"": 1,
-              "\"network-switch-to-network\"": 1,
-              "\"loading-swaps-quotes-quote-counter\"": 1,
-              "\"loading-swaps-quotes-quote-name-check\"": 1,
-              "\"swap-smart-transaction-status-header\"": 1,
-              "\"swap-smart-transaction-status-description\"": 1
-            }
-          },
-          "marginLeft": {
-            "count": 11,
-            "values": {
-              "1": 7,
-              "2": 4
-            }
-          },
           "style": {
-            "count": 10,
+            "count": 9,
             "values": {
               "{{ lineBreak: 'anywhere' }}": 4,
               "{{ whiteSpace: 'nowrap', }}": 2,
               "{{ overflow: 'hidden' }}": 2,
-              "{accountNameStyling}": 1,
-              "{{ flex: '1 0 auto' }}": 1
-            }
-          },
-          "display": {
-            "count": 9,
-            "values": {
-              "{Display.Flex}": 6,
-              "{Display.InlineBlock}": 2,
-              "\"block\"": 1
-            }
-          },
-          "marginRight": {
-            "count": 8,
-            "values": {
-              "1": 3,
-              "2": 2,
-              "4": 3
+              "{accountNameStyling}": 1
             }
           },
           "[spread]": {
@@ -657,14 +590,24 @@
               "{warningProps}": 1
             }
           },
-          "width": {
+          "data-testid": {
             "count": 7,
             "values": {
-              "{BlockSize.Full}": 3,
-              "{BlockSize.FiveSixths}": 1,
-              "{BlockSize.Max}": 1,
-              "{BLOCK_SIZES.FULL}": 1,
-              "{hasDetailTextInSeparateRow ? BlockSize.Full : null}": 1
+              "\"signature-request-network-display\"": 1,
+              "\"snap-ui-markdown-text\"": 1,
+              "\"account-list-address\"": 1,
+              "\"app-header-account-name\"": 1,
+              "\"multichain-product-tour-menu-popover-step-counter\"": 1,
+              "\"network-switch-from-network\"": 1,
+              "\"network-switch-to-network\"": 1
+            }
+          },
+          "marginRight": {
+            "count": 7,
+            "values": {
+              "1": 3,
+              "2": 1,
+              "4": 3
             }
           },
           "paddingTop": {
@@ -676,6 +619,21 @@
               "6": 2
             }
           },
+          "display": {
+            "count": 6,
+            "values": {
+              "{Display.Flex}": 3,
+              "{Display.InlineBlock}": 2,
+              "\"block\"": 1
+            }
+          },
+          "marginLeft": {
+            "count": 5,
+            "values": {
+              "1": 2,
+              "2": 3
+            }
+          },
           "overflowWrap": {
             "count": 5,
             "values": {
@@ -683,17 +641,20 @@
               "{OverflowWrap.BreakWord}": 1
             }
           },
+          "width": {
+            "count": 4,
+            "values": {
+              "{BlockSize.FiveSixths}": 1,
+              "{BlockSize.Max}": 1,
+              "{BlockSize.Full}": 1,
+              "{BLOCK_SIZES.FULL}": 1
+            }
+          },
           "padding": {
             "count": 4,
             "values": {
               "{[1, 1, 2, 2]}": 3,
               "{[0, 4]}": 1
-            }
-          },
-          "justifyContent": {
-            "count": 4,
-            "values": {
-              "{JustifyContent.center}": 4
             }
           },
           "align": {
@@ -725,10 +686,10 @@
               "{TextVariant.bodyMd}": 3
             }
           },
-          "flexWrap": {
+          "justifyContent": {
             "count": 2,
             "values": {
-              "{FlexWrap.NoWrap}": 2
+              "{JustifyContent.center}": 2
             }
           },
           "paddingLeft": {
@@ -767,20 +728,20 @@
               "2": 1
             }
           },
-          "textTransform": {
+          "flexWrap": {
             "count": 1,
             "values": {
-              "{TextTransform.Capitalize}": 1
+              "{FlexWrap.NoWrap}": 1
             }
           }
         }
       },
       "deprecatedByLegacyComponent": {
-        "Text": 383
+        "Text": 347
       }
     },
     "mobile": {
-      "filesScanned": 10166,
+      "filesScanned": 10330,
       "targetComponent": "Text",
       "mmds": {
         "totalInstances": 24,
@@ -815,7 +776,7 @@
               "\"mb-4 self-start text-left\"": 1,
               "\"mt-8 self-start\"": 1,
               "\"mt-4 self-start\"": 1,
-              "{twClassName}": 1,
+              "{className}": 1,
               "\"my-4\"": 1,
               "\"mb-2\"": 1,
               "\"text-center\"": 1,
@@ -1003,7 +964,7 @@
               "\"mb-4 self-start text-left\"": 1,
               "\"mt-8 self-start\"": 1,
               "\"mt-4 self-start\"": 1,
-              "{twClassName}": 1,
+              "{className}": 1,
               "\"my-4\"": 1,
               "\"mb-2\"": 1,
               "\"text-center\"": 1,

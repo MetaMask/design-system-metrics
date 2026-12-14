@@ -1,9 +1,9 @@
 {
   "component": "TextButton",
-  "generatedAt": "2026-12-07T08:20:15.129Z",
+  "generatedAt": "2026-12-14T08:16:57.543Z",
   "projects": {
     "extension": {
-      "filesScanned": 3738,
+      "filesScanned": 3325,
       "targetComponent": "TextButton",
       "mmds": {
         "totalInstances": 3,
@@ -37,20 +37,11 @@
         }
       },
       "deprecated": {
-        "totalInstances": 25,
-        "filesCount": 17,
+        "totalInstances": 22,
+        "filesCount": 15,
         "props": {
-          "size": {
-            "count": 15,
-            "values": {
-              "{ButtonLinkSize.Inherit}": 10,
-              "{BUTTON_SIZES.INHERIT}": 3,
-              "{ButtonLinkSize.Lg}": 1,
-              "{Size.auto}": 1
-            }
-          },
           "href": {
-            "count": 15,
+            "count": 13,
             "values": {
               "{safeWebsite.toString()}": 2,
               "{url}": 2,
@@ -60,15 +51,7 @@
               "{TERMS_OF_USE_LINK}": 1,
               "{href}": 1,
               "{link}": 1,
-              "\"https://snaps.metamask.io/\"": 1,
-              "{ZENDESK_URLS.GAS_FEES}": 1,
-              "{ZENDESK_URLS.SWAPS_USER_GUIDE}": 1
-            }
-          },
-          "target": {
-            "count": 13,
-            "values": {
-              "\"_blank\"": 13
+              "\"https://snaps.metamask.io/\"": 1
             }
           },
           "className": {
@@ -84,8 +67,23 @@
               "\"snap-external-pill\"": 1
             }
           },
-          "onClick": {
+          "size": {
+            "count": 12,
+            "values": {
+              "{ButtonLinkSize.Inherit}": 7,
+              "{BUTTON_SIZES.INHERIT}": 3,
+              "{ButtonLinkSize.Lg}": 1,
+              "{Size.auto}": 1
+            }
+          },
+          "target": {
             "count": 11,
+            "values": {
+              "\"_blank\"": 11
+            }
+          },
+          "onClick": {
+            "count": 9,
             "values": {
               "{() => connectAccount(address)}": 1,
               "{() => switchAccount(address)}": 1,
@@ -95,44 +93,33 @@
               "{handleMetaMaskLinkClick}": 1,
               "{handleLinkClick}": 1,
               "{onClick}": 1,
-              "{() => onShowAllPermissions()}": 1,
-              "{() => { trackEvent( createEventBuilder( 'Clicked \"Gas Fees: Learn More\" Link'...}": 1,
-              "{(e) => { e.preventDefault(); dispatch(setTransactionSettingsOpened(true)); }}": 1
+              "{() => onShowAllPermissions()}": 1
             }
           },
           "externalLink": {
-            "count": 6,
+            "count": 5,
             "values": {
-              "true (shorthand)": 5,
+              "true (shorthand)": 4,
               "{!isMetaMaskUrl}": 1
             }
           },
-          "rel": {
-            "count": 5,
+          "as": {
+            "count": 4,
             "values": {
-              "\"noopener noreferrer\"": 5
+              "\"a\"": 4
             }
           },
-          "as": {
-            "count": 5,
+          "rel": {
+            "count": 3,
             "values": {
-              "\"a\"": 5
+              "\"noopener noreferrer\"": 3
             }
           },
           "textProps": {
-            "count": 4,
-            "values": {
-              "{{ display: Display.Inline, }}": 2,
-              "{{ width: BlockSize.Full }}": 1,
-              "{{ variant: TextVariant.bodyMd, alignItems: AlignItems.flexStart, }}": 1
-            }
-          },
-          "key": {
             "count": 3,
             "values": {
-              "\"privacyNoticeTermsOfUseLink\"": 1,
-              "{origin}": 1,
-              "\"gas-fees-learn-more\"": 1
+              "{{ display: Display.Inline, }}": 2,
+              "{{ width: BlockSize.Full }}": 1
             }
           },
           "display": {
@@ -151,6 +138,13 @@
             "count": 2,
             "values": {
               "true (shorthand)": 2
+            }
+          },
+          "key": {
+            "count": 2,
+            "values": {
+              "\"privacyNoticeTermsOfUseLink\"": 1,
+              "{origin}": 1
             }
           },
           "style": {
@@ -216,20 +210,9 @@
         }
       },
       "overall": {
-        "totalInstances": 28,
-        "filesCount": 19,
+        "totalInstances": 25,
+        "filesCount": 17,
         "props": {
-          "size": {
-            "count": 18,
-            "values": {
-              "{ButtonLinkSize.Inherit}": 10,
-              "{BUTTON_SIZES.INHERIT}": 3,
-              "\"body-md\"": 2,
-              "{ButtonLinkSize.Lg}": 1,
-              "\"body-sm\"": 1,
-              "{Size.auto}": 1
-            }
-          },
           "className": {
             "count": 15,
             "values": {
@@ -244,8 +227,19 @@
               "\"snap-external-pill\"": 1
             }
           },
-          "href": {
+          "size": {
             "count": 15,
+            "values": {
+              "{ButtonLinkSize.Inherit}": 7,
+              "{BUTTON_SIZES.INHERIT}": 3,
+              "\"body-md\"": 2,
+              "{ButtonLinkSize.Lg}": 1,
+              "\"body-sm\"": 1,
+              "{Size.auto}": 1
+            }
+          },
+          "href": {
+            "count": 13,
             "values": {
               "{safeWebsite.toString()}": 2,
               "{url}": 2,
@@ -255,19 +249,17 @@
               "{TERMS_OF_USE_LINK}": 1,
               "{href}": 1,
               "{link}": 1,
-              "\"https://snaps.metamask.io/\"": 1,
-              "{ZENDESK_URLS.GAS_FEES}": 1,
-              "{ZENDESK_URLS.SWAPS_USER_GUIDE}": 1
+              "\"https://snaps.metamask.io/\"": 1
             }
           },
           "target": {
-            "count": 13,
+            "count": 11,
             "values": {
-              "\"_blank\"": 13
+              "\"_blank\"": 11
             }
           },
           "onClick": {
-            "count": 11,
+            "count": 9,
             "values": {
               "{() => connectAccount(address)}": 1,
               "{() => switchAccount(address)}": 1,
@@ -277,45 +269,41 @@
               "{handleMetaMaskLinkClick}": 1,
               "{handleLinkClick}": 1,
               "{onClick}": 1,
-              "{() => onShowAllPermissions()}": 1,
-              "{() => { trackEvent( createEventBuilder( 'Clicked \"Gas Fees: Learn More\" Link'...}": 1,
-              "{(e) => { e.preventDefault(); dispatch(setTransactionSettingsOpened(true)); }}": 1
+              "{() => onShowAllPermissions()}": 1
             }
           },
           "externalLink": {
-            "count": 6,
+            "count": 5,
             "values": {
-              "true (shorthand)": 5,
+              "true (shorthand)": 4,
               "{!isMetaMaskUrl}": 1
             }
           },
-          "rel": {
-            "count": 5,
+          "as": {
+            "count": 4,
             "values": {
-              "\"noopener noreferrer\"": 5
+              "\"a\"": 4
             }
           },
-          "as": {
-            "count": 5,
+          "rel": {
+            "count": 3,
             "values": {
-              "\"a\"": 5
+              "\"noopener noreferrer\"": 3
             }
           },
           "textProps": {
-            "count": 4,
+            "count": 3,
             "values": {
               "{{ display: Display.Inline, }}": 2,
-              "{{ width: BlockSize.Full }}": 1,
-              "{{ variant: TextVariant.bodyMd, alignItems: AlignItems.flexStart, }}": 1
+              "{{ width: BlockSize.Full }}": 1
             }
           },
           "key": {
-            "count": 4,
+            "count": 3,
             "values": {
               "\"privacyNoticeTermsOfUseLink\"": 1,
               "\"importAccountWithSocialMsgLearnMore\"": 1,
-              "{origin}": 1,
-              "\"gas-fees-learn-more\"": 1
+              "{origin}": 1
             }
           },
           "display": {
@@ -405,11 +393,11 @@
         }
       },
       "deprecatedByLegacyComponent": {
-        "ButtonLink": 25
+        "ButtonLink": 22
       }
     },
     "mobile": {
-      "filesScanned": 10166,
+      "filesScanned": 10330,
       "targetComponent": "TextButton",
       "mmds": {
         "totalInstances": 0,

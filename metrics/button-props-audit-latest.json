@@ -1,9 +1,9 @@
 {
   "component": "Button",
-  "generatedAt": "2026-12-07T08:19:20.645Z",
+  "generatedAt": "2026-12-14T08:16:18.200Z",
   "projects": {
     "extension": {
-      "filesScanned": 3738,
+      "filesScanned": 3325,
       "targetComponent": "Button",
       "mmds": {
         "totalInstances": 6,
@@ -83,11 +83,11 @@
         }
       },
       "deprecated": {
-        "totalInstances": 27,
-        "filesCount": 18,
+        "totalInstances": 24,
+        "filesCount": 15,
         "props": {
           "onClick": {
-            "count": 24,
+            "count": 21,
             "values": {
               "{onClose}": 3,
               "{onCancel}": 3,
@@ -96,18 +96,15 @@
               "{() => { dispatch(setIpfsGateway(IPFS_DEFAULT_GATEWAY_URL)); dispatch(setIsIpf...}": 1,
               "{onClick}": 1,
               "{handleBackUp}": 1,
-              "{() => updateArgs({ isOpen: true })}": 1,
               "{handleClick}": 1,
               "{handleScrollDownClick}": 1,
               "{onAccept}": 1,
-              "{() => updateArgs({ isShowingModal: true })}": 1,
               "{onCancel ? (e) => onCancel(e) : undefined}": 1,
               "{onSubmit ? (e) => onSubmit(e) : undefined}": 1,
               "{hasAlerts ? showAlertsModal : onSubmit}": 1,
               "{clearPendingDisconnect}": 1,
               "{handleDisconnectAccount}": 1,
-              "{() => setIsShowingRemoveWarning(true)}": 1,
-              "{() => { updateTransactionSettings(); onModalClose(); }}": 1
+              "{() => setIsShowingRemoveWarning(true)}": 1
             }
           },
           "variant": {
@@ -132,21 +129,9 @@
             }
           },
           "block": {
-            "count": 15,
+            "count": 14,
             "values": {
-              "true (shorthand)": 15
-            }
-          },
-          "disabled": {
-            "count": 9,
-            "values": {
-              "{alertState === LOADING}": 2,
-              "true (shorthand)": 2,
-              "{!isTermsOfUseChecked || !isScrolledToBottom}": 1,
-              "{disabled}": 1,
-              "{Boolean(loading)}": 1,
-              "{snap.preinstalled && snap.removable === false}": 1,
-              "{!didFormChange}": 1
+              "true (shorthand)": 14
             }
           },
           "className": {
@@ -162,8 +147,19 @@
               "\"snap-view__content__remove-button\"": 1
             }
           },
+          "disabled": {
+            "count": 8,
+            "values": {
+              "{alertState === LOADING}": 2,
+              "true (shorthand)": 2,
+              "{!isTermsOfUseChecked || !isScrolledToBottom}": 1,
+              "{disabled}": 1,
+              "{Boolean(loading)}": 1,
+              "{snap.preinstalled && snap.removable === false}": 1
+            }
+          },
           "data-testid": {
-            "count": 9,
+            "count": 8,
             "values": {
               "\"modalSnapLinkButton\"": 1,
               "\"terms-of-use-scroll-button\"": 1,
@@ -172,8 +168,7 @@
               "\"page-container-footer-next\"": 1,
               "\"confirmation-cancel-button\"": 1,
               "\"confirmation-submit-button\"": 1,
-              "\"remove-snap-button\"": 1,
-              "\"update-transaction-settings-button\"": 1
+              "\"remove-snap-button\"": 1
             }
           },
           "width": {
@@ -274,11 +269,11 @@
         }
       },
       "overall": {
-        "totalInstances": 33,
-        "filesCount": 23,
+        "totalInstances": 30,
+        "filesCount": 20,
         "props": {
           "onClick": {
-            "count": 30,
+            "count": 27,
             "values": {
               "{onClose}": 3,
               "{onCancel}": 3,
@@ -290,10 +285,8 @@
               "{cancelTransaction}": 1,
               "{() => onIgnore(checkboxState)}": 1,
               "{handleBackUp}": 1,
-              "{() => updateArgs({ isOpen: true })}": 1,
               "{handleClick}": 1,
               "{handleScrollDownClick}": 1,
-              "{() => updateArgs({ isShowingModal: true })}": 1,
               "{async () => { try { const result = await importAccountFunc(); if (result) { o...}": 1,
               "{() => setShowDisconnectAllModal(true)}": 1,
               "{onCancel ? (e) => onCancel(e) : undefined}": 1,
@@ -301,8 +294,7 @@
               "{hasAlerts ? showAlertsModal : onSubmit}": 1,
               "{clearPendingDisconnect}": 1,
               "{handleDisconnectAccount}": 1,
-              "{() => setIsShowingRemoveWarning(true)}": 1,
-              "{() => { updateTransactionSettings(); onModalClose(); }}": 1
+              "{() => setIsShowingRemoveWarning(true)}": 1
             }
           },
           "variant": {
@@ -328,13 +320,13 @@
             }
           },
           "block": {
-            "count": 15,
+            "count": 14,
             "values": {
-              "true (shorthand)": 15
+              "true (shorthand)": 14
             }
           },
           "data-testid": {
-            "count": 13,
+            "count": 12,
             "values": {
               "\"cancel-button\"": 1,
               "\"modalSnapLinkButton\"": 1,
@@ -347,8 +339,7 @@
               "\"page-container-footer-next\"": 1,
               "\"confirmation-cancel-button\"": 1,
               "\"confirmation-submit-button\"": 1,
-              "\"remove-snap-button\"": 1,
-              "\"update-transaction-settings-button\"": 1
+              "\"remove-snap-button\"": 1
             }
           },
           "className": {
@@ -367,15 +358,14 @@
             }
           },
           "disabled": {
-            "count": 9,
+            "count": 8,
             "values": {
               "{alertState === LOADING}": 2,
               "true (shorthand)": 2,
               "{!isTermsOfUseChecked || !isScrolledToBottom}": 1,
               "{disabled}": 1,
               "{Boolean(loading)}": 1,
-              "{snap.preinstalled && snap.removable === false}": 1,
-              "{!didFormChange}": 1
+              "{snap.preinstalled && snap.removable === false}": 1
             }
           },
           "width": {
@@ -506,12 +496,12 @@
         }
       },
       "deprecatedByLegacyComponent": {
-        "Button": 23,
-        "ButtonPrimary": 4
+        "Button": 21,
+        "ButtonPrimary": 3
       }
     },
     "mobile": {
-      "filesScanned": 10166,
+      "filesScanned": 10330,
       "targetComponent": "Button",
       "mmds": {
         "totalInstances": 2,

@@ -1,9 +1,9 @@
 {
   "component": "ButtonIcon",
-  "generatedAt": "2026-12-07T08:19:29.853Z",
+  "generatedAt": "2026-12-14T08:16:24.790Z",
   "projects": {
     "extension": {
-      "filesScanned": 3738,
+      "filesScanned": 3325,
       "targetComponent": "ButtonIcon",
       "mmds": {
         "totalInstances": 6,
@@ -86,16 +86,15 @@
         }
       },
       "deprecated": {
-        "totalInstances": 15,
-        "filesCount": 14,
+        "totalInstances": 14,
+        "filesCount": 13,
         "props": {
           "iconName": {
-            "count": 15,
+            "count": 14,
             "values": {
               "{IconName.Close}": 5,
               "{IconName.MoreVertical}": 3,
               "\"arrow-left\"": 2,
-              "{IconName.Export}": 1,
               "{expanded ? IconName.ArrowUp : IconName.ArrowDown}": 1,
               "{copied ? IconName.CopySuccess : IconName.Copy}": 1,
               "{IconName.ArrowLeft}": 1,
@@ -103,9 +102,8 @@
             }
           },
           "onClick": {
-            "count": 14,
+            "count": 13,
             "values": {
-              "{() => { global.platform.openTab({ url: 'test', }); }}": 1,
               "{onShowOptions}": 1,
               "{hideModal}": 1,
               "{handleOpen}": 1,
@@ -122,11 +120,11 @@
             }
           },
           "size": {
-            "count": 13,
+            "count": 12,
             "values": {
               "{ButtonIconSize.Md}": 5,
-              "{IconSize.Sm}": 3,
               "{ButtonIconSize.Sm}": 2,
+              "{IconSize.Sm}": 2,
               "{Size.SM}": 2,
               "\"md\"": 1
             }
@@ -141,15 +139,6 @@
               "{t('snapHomeMenu')}": 1,
               "{t('back')}": 1,
               "{t('scrollDown')}": 1
-            }
-          },
-          "color": {
-            "count": 5,
-            "values": {
-              "{IconColor.iconMuted}": 2,
-              "{IconColor.iconDefault}": 1,
-              "{Color.iconDefault}": 1,
-              "{IconColor.primaryInverse}": 1
             }
           },
           "className": {
@@ -172,10 +161,13 @@
               "\"scroll-to-bottom\"": 1
             }
           },
-          "padding": {
-            "count": 1,
+          "color": {
+            "count": 4,
             "values": {
-              "2": 1
+              "{IconColor.iconDefault}": 1,
+              "{Color.iconDefault}": 1,
+              "{IconColor.iconMuted}": 1,
+              "{IconColor.primaryInverse}": 1
             }
           },
           "ref": {
@@ -211,17 +203,16 @@
         }
       },
       "overall": {
-        "totalInstances": 21,
-        "filesCount": 20,
+        "totalInstances": 20,
+        "filesCount": 19,
         "props": {
           "iconName": {
-            "count": 21,
+            "count": 20,
             "values": {
               "{IconName.MoreVertical}": 5,
               "{IconName.Close}": 5,
               "{IconName.ArrowLeft}": 3,
               "\"arrow-left\"": 2,
-              "{IconName.Export}": 1,
               "{expanded ? IconName.ArrowUp : IconName.ArrowDown}": 1,
               "{showPassword ? IconName.Eye : IconName.EyeSlash}": 1,
               "{showPrivateKey ? IconName.Eye : IconName.EyeSlash}": 1,
@@ -230,10 +221,9 @@
             }
           },
           "onClick": {
-            "count": 20,
+            "count": 19,
             "values": {
               "{handleBack}": 2,
-              "{() => { global.platform.openTab({ url: 'test', }); }}": 1,
               "{onShowOptions}": 1,
               "{hideModal}": 1,
               "{handleOpen}": 1,
@@ -254,11 +244,11 @@
             }
           },
           "size": {
-            "count": 19,
+            "count": 18,
             "values": {
               "{ButtonIconSize.Md}": 9,
               "{ButtonIconSize.Sm}": 4,
-              "{IconSize.Sm}": 3,
+              "{IconSize.Sm}": 2,
               "{Size.SM}": 2,
               "\"md\"": 1
             }
@@ -307,11 +297,11 @@
             }
           },
           "color": {
-            "count": 5,
+            "count": 4,
             "values": {
-              "{IconColor.iconMuted}": 2,
               "{IconColor.iconDefault}": 1,
               "{Color.iconDefault}": 1,
+              "{IconColor.iconMuted}": 1,
               "{IconColor.primaryInverse}": 1
             }
           },
@@ -334,12 +324,6 @@
             "values": {
               "{{ className: IconColor.IconDefault }}": 1,
               "{{ className: IconColor.InfoInverse }}": 1
-            }
-          },
-          "padding": {
-            "count": 1,
-            "values": {
-              "2": 1
             }
           },
           "onKeyUp": {
@@ -369,11 +353,11 @@
         }
       },
       "deprecatedByLegacyComponent": {
-        "ButtonIcon": 15
+        "ButtonIcon": 14
       }
     },
     "mobile": {
-      "filesScanned": 10166,
+      "filesScanned": 10330,
       "targetComponent": "ButtonIcon",
       "mmds": {
         "totalInstances": 3,
