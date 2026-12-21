@@ -1,6 +1,6 @@
 {
   "project": "extension",
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "teams": [
     "@MetaMask/accounts-engineers",
     "@MetaMask/confirmations",
@@ -16,15 +16,15 @@
     "@MetaMask/web3auth"
   ],
   "summary": {
-    "filesScanned": 1654,
-    "totalJSXUsages": 10732,
+    "filesScanned": 1659,
+    "totalJSXUsages": 10790,
     "trackedDeprecated": 2167,
-    "trackedMMDS": 5208,
-    "untrackedTotal": 3357,
-    "uniqueUntrackedComponents": 115,
+    "trackedMMDS": 5246,
+    "untrackedTotal": 3377,
+    "uniqueUntrackedComponents": 116,
     "replaceableNow": 60,
-    "replaceableInstances": 748,
-    "futureDSCandidates": 55,
+    "replaceableInstances": 752,
+    "futureDSCandidates": 56,
     "codeOwnerBreakdown": {
       "@MetaMask/perps": {
         "replaceableComponents": 11,
@@ -63,8 +63,8 @@
       },
       "@MetaMask/confirmations": {
         "replaceableComponents": 21,
-        "futureDSComponents": 21,
-        "replaceableInstances": 160
+        "futureDSComponents": 22,
+        "replaceableInstances": 164
       },
       "@MetaMask/metamask-assets": {
         "replaceableComponents": 9,
@@ -235,6 +235,72 @@
       }
     },
     {
+      "component": "ConfirmInfoSection",
+      "instances": 40,
+      "fileCount": 28,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/app/confirm/info/row/section",
+      "importSources": [
+        "../../../components/app/confirm/info/row/section",
+        "../../../../components/app/confirm/info/row/section",
+        "../../../../../components/app/confirm/info/row/section",
+        "../../../../../../components/app/confirm/info/row/section",
+        "../../../../../../../components/app/confirm/info/row/section"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "SectionDivider",
+          "confidence": "medium"
+        },
+        {
+          "component": "SectionHeader",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/confirmations"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/confirmations": 40
+      }
+    },
+    {
+      "component": "ConfirmInfoRowText",
+      "instances": 40,
+      "fileCount": 19,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/app/confirm/info/row/text",
+      "importSources": [
+        "../../../../../components/app/confirm/info/row/text",
+        "../../../../../components/app/confirm/info/row",
+        "./text",
+        "../../../../../../components/app/confirm/info/row",
+        "../../../../../../../components/app/confirm/info/row"
+      ],
+      "mmdsMatches": [
+        {
+          "component": "Text",
+          "confidence": "high"
+        },
+        {
+          "component": "HelpText",
+          "confidence": "medium"
+        },
+        {
+          "component": "SensitiveText",
+          "confidence": "medium"
+        }
+      ],
+      "codeOwners": [
+        "@MetaMask/confirmations",
+        "@unknown"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/confirmations": 39,
+        "@unknown": 1
+      }
+    },
+    {
       "component": "ToastContent",
       "instances": 39,
       "fileCount": 26,
@@ -327,72 +393,6 @@
         "@MetaMask/accounts-engineers": 11,
         "@MetaMask/core-extension-ux": 5,
         "@MetaMask/metamask-assets": 2
-      }
-    },
-    {
-      "component": "ConfirmInfoSection",
-      "instances": 39,
-      "fileCount": 27,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "components/app/confirm/info/row/section",
-      "importSources": [
-        "../../../components/app/confirm/info/row/section",
-        "../../../../components/app/confirm/info/row/section",
-        "../../../../../components/app/confirm/info/row/section",
-        "../../../../../../components/app/confirm/info/row/section",
-        "../../../../../../../components/app/confirm/info/row/section"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "SectionDivider",
-          "confidence": "medium"
-        },
-        {
-          "component": "SectionHeader",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/confirmations"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/confirmations": 39
-      }
-    },
-    {
-      "component": "ConfirmInfoRowText",
-      "instances": 37,
-      "fileCount": 18,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "components/app/confirm/info/row/text",
-      "importSources": [
-        "../../../../../components/app/confirm/info/row/text",
-        "../../../../../components/app/confirm/info/row",
-        "./text",
-        "../../../../../../components/app/confirm/info/row",
-        "../../../../../../../components/app/confirm/info/row"
-      ],
-      "mmdsMatches": [
-        {
-          "component": "Text",
-          "confidence": "high"
-        },
-        {
-          "component": "HelpText",
-          "confidence": "medium"
-        },
-        {
-          "component": "SensitiveText",
-          "confidence": "medium"
-        }
-      ],
-      "codeOwners": [
-        "@MetaMask/confirmations",
-        "@unknown"
-      ],
-      "codeOwnerBreakdown": {
-        "@MetaMask/confirmations": 36,
-        "@unknown": 1
       }
     },
     {
@@ -2130,8 +2130,8 @@
     },
     {
       "component": "ConfirmInfoRow",
-      "instances": 75,
-      "fileCount": 46,
+      "instances": 78,
+      "fileCount": 47,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "components/app/confirm/info/row/row",
       "importSources": [
@@ -2155,7 +2155,7 @@
         "@MetaMask/perps"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/confirmations": 69,
+        "@MetaMask/confirmations": 72,
         "@MetaMask/perps": 1,
         "@unknown": 5
       }
@@ -2257,8 +2257,8 @@
     },
     {
       "component": "ConfirmInfoRowAddress",
-      "instances": 16,
-      "fileCount": 12,
+      "instances": 17,
+      "fileCount": 13,
       "sourceCategory": "local-oneoff",
       "canonicalSource": "components/app/confirm/info/row/address",
       "importSources": [
@@ -2272,7 +2272,7 @@
         "@MetaMask/confirmations"
       ],
       "codeOwnerBreakdown": {
-        "@MetaMask/confirmations": 16
+        "@MetaMask/confirmations": 17
       }
     },
     {
@@ -2427,6 +2427,24 @@
       }
     },
     {
+      "component": "MoneyTransactionDetailsRow",
+      "instances": 11,
+      "fileCount": 2,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/money-transaction-details-row",
+      "importSources": [
+        "./components/money-transaction-details-row",
+        "./money-transaction-details-row"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@unknown"
+      ],
+      "codeOwnerBreakdown": {
+        "@unknown": 11
+      }
+    },
+    {
       "component": "Spinner",
       "instances": 11,
       "fileCount": 11,
@@ -2449,24 +2467,6 @@
         "@MetaMask/accounts-engineers": 1,
         "@MetaMask/money-movement": 2,
         "@unknown": 8
-      }
-    },
-    {
-      "component": "MoneyTransactionDetailsRow",
-      "instances": 11,
-      "fileCount": 2,
-      "sourceCategory": "local-oneoff",
-      "canonicalSource": "components/money-transaction-details-row",
-      "importSources": [
-        "./components/money-transaction-details-row",
-        "./money-transaction-details-row"
-      ],
-      "mmdsMatches": [],
-      "codeOwners": [
-        "@unknown"
-      ],
-      "codeOwnerBreakdown": {
-        "@unknown": 11
       }
     },
     {
@@ -3252,6 +3252,23 @@
         "../../../../../../components/app/confirm/info/row",
         "../../../../../../../components/app/confirm/info/row/url",
         "../../../../../../../components/app/confirm/info/row"
+      ],
+      "mmdsMatches": [],
+      "codeOwners": [
+        "@MetaMask/confirmations"
+      ],
+      "codeOwnerBreakdown": {
+        "@MetaMask/confirmations": 5
+      }
+    },
+    {
+      "component": "ConfirmInfoExpandableRow",
+      "instances": 5,
+      "fileCount": 4,
+      "sourceCategory": "local-oneoff",
+      "canonicalSource": "components/app/confirm/info/row/expandable-row",
+      "importSources": [
+        "../../../../../../../components/app/confirm/info/row/expandable-row"
       ],
       "mmdsMatches": [],
       "codeOwners": [

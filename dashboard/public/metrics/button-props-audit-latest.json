@@ -1,9 +1,9 @@
 {
   "component": "Button",
-  "generatedAt": "2026-12-14T08:16:18.200Z",
+  "generatedAt": "2026-12-21T08:16:42.977Z",
   "projects": {
     "extension": {
-      "filesScanned": 3325,
+      "filesScanned": 3346,
       "targetComponent": "Button",
       "mmds": {
         "totalInstances": 6,
@@ -501,24 +501,35 @@
       }
     },
     "mobile": {
-      "filesScanned": 10330,
+      "filesScanned": 10379,
       "targetComponent": "Button",
       "mmds": {
-        "totalInstances": 2,
-        "filesCount": 2,
+        "totalInstances": 4,
+        "filesCount": 3,
         "props": {
           "variant": {
-            "count": 2,
+            "count": 4,
             "values": {
+              "{ButtonVariant.Secondary}": 2,
               "{ButtonVariant.Tertiary}": 1,
-              "{ButtonVariant.Secondary}": 1
+              "{ButtonVariant.Primary}": 1
             }
           },
           "onPress": {
-            "count": 2,
+            "count": 4,
             "values": {
               "{this.onLearnMore}": 1,
-              "{() => handleWordSelect(word, i)}": 1
+              "{() => handleWordSelect(word, i)}": 1,
+              "{handleRequestClose}": 1,
+              "{() => saveAndClose(nonce)}": 1
+            }
+          },
+          "className": {
+            "count": 4,
+            "values": {
+              "\"flex-1\"": 2,
+              "\"mb-3.5 w-full\"": 1,
+              "\"flex-1 rounded-[12px]\"": 1
             }
           },
           "testID": {
@@ -526,13 +537,6 @@
             "values": {
               "{ProtectWalletModalSelectorsIDs.LEARN_MORE_BUTTON}": 1,
               "{`${ManualBackUpStepsSelectorsIDs.MISSING_WORDS}-${i}`}": 1
-            }
-          },
-          "className": {
-            "count": 2,
-            "values": {
-              "\"mb-3.5 w-full\"": 1,
-              "\"flex-1 rounded-[12px]\"": 1
             }
           },
           "key": {
@@ -665,11 +669,11 @@
         }
       },
       "overall": {
-        "totalInstances": 12,
-        "filesCount": 6,
+        "totalInstances": 14,
+        "filesCount": 7,
         "props": {
           "onPress": {
-            "count": 12,
+            "count": 14,
             "values": {
               "{toggleModal}": 2,
               "{onCancelPress}": 1,
@@ -681,17 +685,20 @@
               "{onPrimary}": 1,
               "{onSecondary}": 1,
               "{handleSubmit}": 1,
-              "{() => handleWordSelect(word, i)}": 1
+              "{() => handleWordSelect(word, i)}": 1,
+              "{handleRequestClose}": 1,
+              "{() => saveAndClose(nonce)}": 1
             }
           },
           "variant": {
-            "count": 12,
+            "count": 14,
             "values": {
               "{ButtonVariants.Primary}": 5,
               "{ButtonVariants.Secondary}": 4,
+              "{ButtonVariant.Secondary}": 2,
               "{ButtonVariant.Tertiary}": 1,
               "{dataCollectionForMarketing ? ButtonVariants.Secondary : ButtonVariants.Primary}": 1,
-              "{ButtonVariant.Secondary}": 1
+              "{ButtonVariant.Primary}": 1
             }
           },
           "size": {
@@ -754,8 +761,9 @@
             }
           },
           "className": {
-            "count": 2,
+            "count": 4,
             "values": {
+              "\"flex-1\"": 2,
               "\"mb-3.5 w-full\"": 1,
               "\"flex-1 rounded-[12px]\"": 1
             }
